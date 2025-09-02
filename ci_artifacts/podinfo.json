@@ -1,0 +1,2808 @@
+{
+	"pod": {
+		"metadata": {
+			"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+			"namespace": "ci",
+			"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+			"resourceVersion": "4322304637",
+			"creationTimestamp": "2025-06-03T08:06:08Z",
+			"labels": {
+				"ci-workload": "prowjobs",
+				"ci-workload-namespace": "ci",
+				"ci.openshift.io/generator": "prowgen",
+				"created-by-prow": "true",
+				"event-GUID": "93040c10-4051-11f0-87b3-42a342fd0ca5",
+				"pj-rehearse.openshift.io/can-be-rehearsed": "true",
+				"prow.k8s.io/build-id": "1929811827588337664",
+				"prow.k8s.io/context": "hypershift-pr-check",
+				"prow.k8s.io/id": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"prow.k8s.io/is-optional": "true",
+				"prow.k8s.io/job": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+				"prow.k8s.io/plank-version": "v20250522-9b3f5faca",
+				"prow.k8s.io/refs.base_ref": "main",
+				"prow.k8s.io/refs.org": "openshift",
+				"prow.k8s.io/refs.pull": "2957",
+				"prow.k8s.io/refs.repo": "osde2e",
+				"prow.k8s.io/type": "presubmit"
+			},
+			"annotations": {
+				"k8s.ovn.org/pod-networks": "{\"default\":{\"ip_addresses\":[\"10.130.80.132/23\"],\"mac_address\":\"0a:58:0a:82:50:84\",\"gateway_ips\":[\"10.130.80.1\"],\"routes\":[{\"dest\":\"10.128.0.0/14\",\"nextHop\":\"10.130.80.1\"},{\"dest\":\"172.30.0.0/16\",\"nextHop\":\"10.130.80.1\"},{\"dest\":\"169.254.169.5/32\",\"nextHop\":\"10.130.80.1\"},{\"dest\":\"100.64.0.0/16\",\"nextHop\":\"10.130.80.1\"}],\"ip_address\":\"10.130.80.132/23\",\"gateway_ip\":\"10.130.80.1\",\"role\":\"primary\"}}",
+				"k8s.v1.cni.cncf.io/network-status": "[{\n    \"name\": \"ovn-kubernetes\",\n    \"interface\": \"eth0\",\n    \"ips\": [\n        \"10.130.80.132\"\n    ],\n    \"mac\": \"0a:58:0a:82:50:84\",\n    \"default\": true,\n    \"dns\": {}\n}]",
+				"openshift.io/scc": "restricted-v2",
+				"prow.k8s.io/context": "ci/prow/hypershift-pr-check",
+				"prow.k8s.io/job": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+				"seccomp.security.alpha.kubernetes.io/pod": "runtime/default"
+			},
+			"finalizers": [
+				"prow.x-k8s.io/gcsk8sreporter"
+			],
+			"managedFields": [
+				{
+					"manager": "crier",
+					"operation": "Update",
+					"apiVersion": "v1",
+					"time": "2025-06-03T08:06:08Z",
+					"fieldsType": "FieldsV1",
+					"fieldsV1": {
+						"f:metadata": {
+							"f:finalizers": {
+								".": {},
+								"v:\"prow.x-k8s.io/gcsk8sreporter\"": {}
+							}
+						}
+					}
+				},
+				{
+					"manager": "ip-10-29-193-208",
+					"operation": "Update",
+					"apiVersion": "v1",
+					"time": "2025-06-03T08:06:08Z",
+					"fieldsType": "FieldsV1",
+					"fieldsV1": {
+						"f:metadata": {
+							"f:annotations": {
+								"f:k8s.ovn.org/pod-networks": {}
+							}
+						}
+					},
+					"subresource": "status"
+				},
+				{
+					"manager": "prow-controller-manager",
+					"operation": "Update",
+					"apiVersion": "v1",
+					"time": "2025-06-03T08:06:08Z",
+					"fieldsType": "FieldsV1",
+					"fieldsV1": {
+						"f:metadata": {
+							"f:annotations": {
+								".": {},
+								"f:prow.k8s.io/context": {},
+								"f:prow.k8s.io/job": {}
+							},
+							"f:labels": {
+								".": {},
+								"f:ci.openshift.io/generator": {},
+								"f:created-by-prow": {},
+								"f:event-GUID": {},
+								"f:pj-rehearse.openshift.io/can-be-rehearsed": {},
+								"f:prow.k8s.io/build-id": {},
+								"f:prow.k8s.io/context": {},
+								"f:prow.k8s.io/id": {},
+								"f:prow.k8s.io/is-optional": {},
+								"f:prow.k8s.io/job": {},
+								"f:prow.k8s.io/plank-version": {},
+								"f:prow.k8s.io/refs.base_ref": {},
+								"f:prow.k8s.io/refs.org": {},
+								"f:prow.k8s.io/refs.pull": {},
+								"f:prow.k8s.io/refs.repo": {},
+								"f:prow.k8s.io/type": {}
+							}
+						},
+						"f:spec": {
+							"f:containers": {
+								"k:{\"name\":\"sidecar\"}": {
+									".": {},
+									"f:env": {
+										".": {},
+										"k:{\"name\":\"JOB_SPEC\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"SIDECAR_OPTIONS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										}
+									},
+									"f:image": {},
+									"f:imagePullPolicy": {},
+									"f:name": {},
+									"f:resources": {
+										".": {},
+										"f:limits": {
+											".": {},
+											"f:memory": {}
+										},
+										"f:requests": {
+											".": {},
+											"f:cpu": {},
+											"f:memory": {}
+										}
+									},
+									"f:terminationMessagePath": {},
+									"f:terminationMessagePolicy": {},
+									"f:volumeMounts": {
+										".": {},
+										"k:{\"mountPath\":\"/etc/pull-secret\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/etc/report\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/logs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/secrets/gcs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/secrets/manifest-tool\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-common\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-credentials\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-hypershift-credentials\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										}
+									}
+								},
+								"k:{\"name\":\"test\"}": {
+									".": {},
+									"f:command": {},
+									"f:env": {
+										".": {},
+										"k:{\"name\":\"ARTIFACTS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"BUILD_ID\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"BUILD_NUMBER\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"CI\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"ENTRYPOINT_OPTIONS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"GOPATH\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"JOB_NAME\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"JOB_SPEC\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"JOB_TYPE\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PROW_JOB_ID\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_BASE_REF\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_BASE_SHA\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_HEAD_REF\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_NUMBER\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_PULL_SHA\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_REFS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"PULL_TITLE\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"REPO_NAME\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"REPO_OWNER\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										}
+									},
+									"f:image": {},
+									"f:imagePullPolicy": {},
+									"f:name": {},
+									"f:resources": {
+										".": {},
+										"f:requests": {
+											".": {},
+											"f:cpu": {}
+										}
+									},
+									"f:terminationMessagePath": {},
+									"f:terminationMessagePolicy": {},
+									"f:volumeMounts": {
+										".": {},
+										"k:{\"mountPath\":\"/etc/pull-secret\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/etc/report\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/home/prow/go\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/logs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/secrets/gcs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/manifest-tool\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-common\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-credentials\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/secrets/osde2e-hypershift-credentials\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {},
+											"f:readOnly": {}
+										},
+										"k:{\"mountPath\":\"/tools\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										}
+									},
+									"f:workingDir": {}
+								}
+							},
+							"f:dnsPolicy": {},
+							"f:enableServiceLinks": {},
+							"f:initContainers": {
+								".": {},
+								"k:{\"name\":\"clonerefs\"}": {
+									".": {},
+									"f:env": {
+										".": {},
+										"k:{\"name\":\"CLONEREFS_OPTIONS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										}
+									},
+									"f:image": {},
+									"f:imagePullPolicy": {},
+									"f:name": {},
+									"f:resources": {
+										".": {},
+										"f:limits": {
+											".": {},
+											"f:memory": {}
+										},
+										"f:requests": {
+											".": {},
+											"f:cpu": {},
+											"f:memory": {}
+										}
+									},
+									"f:terminationMessagePath": {},
+									"f:terminationMessagePolicy": {},
+									"f:volumeMounts": {
+										".": {},
+										"k:{\"mountPath\":\"/home/prow/go\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/logs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/tmp\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										}
+									}
+								},
+								"k:{\"name\":\"initupload\"}": {
+									".": {},
+									"f:env": {
+										".": {},
+										"k:{\"name\":\"INITUPLOAD_OPTIONS\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										},
+										"k:{\"name\":\"JOB_SPEC\"}": {
+											".": {},
+											"f:name": {},
+											"f:value": {}
+										}
+									},
+									"f:image": {},
+									"f:imagePullPolicy": {},
+									"f:name": {},
+									"f:resources": {
+										".": {},
+										"f:limits": {
+											".": {},
+											"f:memory": {}
+										},
+										"f:requests": {
+											".": {},
+											"f:cpu": {},
+											"f:memory": {}
+										}
+									},
+									"f:terminationMessagePath": {},
+									"f:terminationMessagePolicy": {},
+									"f:volumeMounts": {
+										".": {},
+										"k:{\"mountPath\":\"/logs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										},
+										"k:{\"mountPath\":\"/secrets/gcs\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										}
+									}
+								},
+								"k:{\"name\":\"place-entrypoint\"}": {
+									".": {},
+									"f:args": {},
+									"f:image": {},
+									"f:imagePullPolicy": {},
+									"f:name": {},
+									"f:resources": {
+										".": {},
+										"f:limits": {
+											".": {},
+											"f:memory": {}
+										},
+										"f:requests": {
+											".": {},
+											"f:cpu": {},
+											"f:memory": {}
+										}
+									},
+									"f:terminationMessagePath": {},
+									"f:terminationMessagePolicy": {},
+									"f:volumeMounts": {
+										".": {},
+										"k:{\"mountPath\":\"/tools\"}": {
+											".": {},
+											"f:mountPath": {},
+											"f:name": {}
+										}
+									}
+								}
+							},
+							"f:restartPolicy": {},
+							"f:schedulerName": {},
+							"f:securityContext": {},
+							"f:serviceAccount": {},
+							"f:serviceAccountName": {},
+							"f:terminationGracePeriodSeconds": {},
+							"f:volumes": {
+								".": {},
+								"k:{\"name\":\"clonerefs-tmp\"}": {
+									".": {},
+									"f:emptyDir": {},
+									"f:name": {}
+								},
+								"k:{\"name\":\"code\"}": {
+									".": {},
+									"f:emptyDir": {},
+									"f:name": {}
+								},
+								"k:{\"name\":\"gcs-credentials\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"logs\"}": {
+									".": {},
+									"f:emptyDir": {},
+									"f:name": {}
+								},
+								"k:{\"name\":\"manifest-tool-local-pusher\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"osde2e-common\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"osde2e-credentials\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"osde2e-hypershift-credentials\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"pull-secret\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"result-aggregator\"}": {
+									".": {},
+									"f:name": {},
+									"f:secret": {
+										".": {},
+										"f:defaultMode": {},
+										"f:secretName": {}
+									}
+								},
+								"k:{\"name\":\"tools\"}": {
+									".": {},
+									"f:emptyDir": {},
+									"f:name": {}
+								}
+							}
+						}
+					}
+				},
+				{
+					"manager": "multus-daemon",
+					"operation": "Update",
+					"apiVersion": "v1",
+					"time": "2025-06-03T08:06:09Z",
+					"fieldsType": "FieldsV1",
+					"fieldsV1": {
+						"f:metadata": {
+							"f:annotations": {
+								"f:k8s.v1.cni.cncf.io/network-status": {}
+							}
+						}
+					},
+					"subresource": "status"
+				},
+				{
+					"manager": "kubelet",
+					"operation": "Update",
+					"apiVersion": "v1",
+					"time": "2025-06-03T08:20:26Z",
+					"fieldsType": "FieldsV1",
+					"fieldsV1": {
+						"f:status": {
+							"f:conditions": {
+								"k:{\"type\":\"ContainersReady\"}": {
+									".": {},
+									"f:lastProbeTime": {},
+									"f:lastTransitionTime": {},
+									"f:reason": {},
+									"f:status": {},
+									"f:type": {}
+								},
+								"k:{\"type\":\"Initialized\"}": {
+									".": {},
+									"f:lastProbeTime": {},
+									"f:lastTransitionTime": {},
+									"f:status": {},
+									"f:type": {}
+								},
+								"k:{\"type\":\"PodReadyToStartContainers\"}": {
+									".": {},
+									"f:lastProbeTime": {},
+									"f:lastTransitionTime": {},
+									"f:status": {},
+									"f:type": {}
+								},
+								"k:{\"type\":\"Ready\"}": {
+									".": {},
+									"f:lastProbeTime": {},
+									"f:lastTransitionTime": {},
+									"f:reason": {},
+									"f:status": {},
+									"f:type": {}
+								}
+							},
+							"f:containerStatuses": {},
+							"f:hostIP": {},
+							"f:hostIPs": {},
+							"f:initContainerStatuses": {},
+							"f:phase": {},
+							"f:podIP": {},
+							"f:podIPs": {
+								".": {},
+								"k:{\"ip\":\"10.130.80.132\"}": {
+									".": {},
+									"f:ip": {}
+								}
+							},
+							"f:startTime": {}
+						}
+					},
+					"subresource": "status"
+				}
+			]
+		},
+		"spec": {
+			"volumes": [
+				{
+					"name": "manifest-tool-local-pusher",
+					"secret": {
+						"secretName": "manifest-tool-local-pusher",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "osde2e-common",
+					"secret": {
+						"secretName": "osde2e-common",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "osde2e-credentials",
+					"secret": {
+						"secretName": "osde2e-credentials",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "osde2e-hypershift-credentials",
+					"secret": {
+						"secretName": "osde2e-hypershift-credentials",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "pull-secret",
+					"secret": {
+						"secretName": "registry-pull-credentials",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "result-aggregator",
+					"secret": {
+						"secretName": "result-aggregator",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "logs",
+					"emptyDir": {}
+				},
+				{
+					"name": "tools",
+					"emptyDir": {}
+				},
+				{
+					"name": "gcs-credentials",
+					"secret": {
+						"secretName": "gce-sa-credentials-gcs-publisher",
+						"defaultMode": 420
+					}
+				},
+				{
+					"name": "clonerefs-tmp",
+					"emptyDir": {}
+				},
+				{
+					"name": "code",
+					"emptyDir": {}
+				},
+				{
+					"name": "kube-api-access-zfqtz",
+					"projected": {
+						"sources": [
+							{
+								"serviceAccountToken": {
+									"expirationSeconds": 3607,
+									"path": "token"
+								}
+							},
+							{
+								"configMap": {
+									"name": "kube-root-ca.crt",
+									"items": [
+										{
+											"key": "ca.crt",
+											"path": "ca.crt"
+										}
+									]
+								}
+							},
+							{
+								"downwardAPI": {
+									"items": [
+										{
+											"path": "namespace",
+											"fieldRef": {
+												"apiVersion": "v1",
+												"fieldPath": "metadata.namespace"
+											}
+										}
+									]
+								}
+							},
+							{
+								"configMap": {
+									"name": "openshift-service-ca.crt",
+									"items": [
+										{
+											"key": "service-ca.crt",
+											"path": "service-ca.crt"
+										}
+									]
+								}
+							}
+						],
+						"defaultMode": 420
+					}
+				}
+			],
+			"initContainers": [
+				{
+					"name": "ci-scheduling-dns-wait",
+					"image": "registry.access.redhat.com/ubi8",
+					"command": [
+						"/bin/sh",
+						"-c",
+						"declare -i T; until [[ \"$ret\" == \"0\" ]] || [[ \"$T\" -gt \"120\" ]]; do curl http://static.redhat.com/test/rhel-networkmanager.txt \u003e /dev/null; ret=$?; sleep 1; let \"T+=1\"; done"
+					],
+					"resources": {
+						"requests": {
+							"cpu": "100m",
+							"memory": "200Mi"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "File",
+					"imagePullPolicy": "Always",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				},
+				{
+					"name": "clonerefs",
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca",
+					"env": [
+						{
+							"name": "CLONEREFS_OPTIONS",
+							"value": "{\"src_root\":\"/home/prow/go\",\"log\":\"/logs/clone.json\",\"git_user_name\":\"ci-robot\",\"git_user_email\":\"ci-robot@k8s.io\",\"refs\":[{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]}],\"github_api_endpoints\":[\"https://api.github.com\"]}"
+						}
+					],
+					"resources": {
+						"limits": {
+							"memory": "3Gi"
+						},
+						"requests": {
+							"cpu": "100m",
+							"memory": "500Mi"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "code",
+							"mountPath": "/home/prow/go"
+						},
+						{
+							"name": "clonerefs-tmp",
+							"mountPath": "/tmp"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "FallbackToLogsOnError",
+					"imagePullPolicy": "IfNotPresent",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				},
+				{
+					"name": "initupload",
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca",
+					"env": [
+						{
+							"name": "INITUPLOAD_OPTIONS",
+							"value": "{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"],\"gcs_credentials_file\":\"/secrets/gcs/service-account.json\",\"dry_run\":false,\"log\":\"/logs/clone.json\"}"
+						},
+						{
+							"name": "JOB_SPEC",
+							"value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+						}
+					],
+					"resources": {
+						"limits": {
+							"memory": "200Mi"
+						},
+						"requests": {
+							"cpu": "100m",
+							"memory": "50Mi"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "gcs-credentials",
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "FallbackToLogsOnError",
+					"imagePullPolicy": "IfNotPresent",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				},
+				{
+					"name": "place-entrypoint",
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+					"args": [
+						"--copy-mode-only"
+					],
+					"resources": {
+						"limits": {
+							"memory": "100Mi"
+						},
+						"requests": {
+							"cpu": "100m",
+							"memory": "25Mi"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "tools",
+							"mountPath": "/tools"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "FallbackToLogsOnError",
+					"imagePullPolicy": "IfNotPresent",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				}
+			],
+			"containers": [
+				{
+					"name": "test",
+					"image": "image-registry.openshift-image-registry.svc:5000/ci/ci-operator@sha256:2b4b458e9eb226b45de4cf4101e3d5219bb9ce61e20bad968954eb3dd68abc1f",
+					"command": [
+						"/tools/entrypoint"
+					],
+					"workingDir": "/home/prow/go/src/github.com/openshift/osde2e",
+					"env": [
+						{
+							"name": "ARTIFACTS",
+							"value": "/logs/artifacts"
+						},
+						{
+							"name": "BUILD_ID",
+							"value": "1929811827588337664"
+						},
+						{
+							"name": "BUILD_NUMBER",
+							"value": "1929811827588337664"
+						},
+						{
+							"name": "CI",
+							"value": "true"
+						},
+						{
+							"name": "GOPATH",
+							"value": "/home/prow/go"
+						},
+						{
+							"name": "JOB_NAME",
+							"value": "pull-ci-openshift-osde2e-main-hypershift-pr-check"
+						},
+						{
+							"name": "JOB_SPEC",
+							"value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+						},
+						{
+							"name": "JOB_TYPE",
+							"value": "presubmit"
+						},
+						{
+							"name": "PROW_JOB_ID",
+							"value": "e529cf14-230a-4224-9b0f-1b6998f35cae"
+						},
+						{
+							"name": "PULL_BASE_REF",
+							"value": "main"
+						},
+						{
+							"name": "PULL_BASE_SHA",
+							"value": "37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788"
+						},
+						{
+							"name": "PULL_HEAD_REF",
+							"value": "SDCICD-1561"
+						},
+						{
+							"name": "PULL_NUMBER",
+							"value": "2957"
+						},
+						{
+							"name": "PULL_PULL_SHA",
+							"value": "f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+						},
+						{
+							"name": "PULL_REFS",
+							"value": "main:37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788,2957:f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+						},
+						{
+							"name": "PULL_TITLE",
+							"value": "SDCICD-1561: re-request konflux pipelines"
+						},
+						{
+							"name": "REPO_NAME",
+							"value": "osde2e"
+						},
+						{
+							"name": "REPO_OWNER",
+							"value": "openshift"
+						},
+						{
+							"name": "ENTRYPOINT_OPTIONS",
+							"value": "{\"timeout\":21600000000000,\"grace_period\":3600000000000,\"artifact_dir\":\"/logs/artifacts\",\"args\":[\"ci-operator\",\"--gcs-upload-secret=/secrets/gcs/service-account.json\",\"--image-import-pull-secret=/etc/pull-secret/.dockerconfigjson\",\"--report-credentials-file=/etc/report/credentials\",\"--secret-dir=/secrets/osde2e-common\",\"--secret-dir=/secrets/osde2e-credentials\",\"--secret-dir=/secrets/osde2e-hypershift-credentials\",\"--target=hypershift-pr-check\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}"
+						}
+					],
+					"resources": {
+						"requests": {
+							"cpu": "10m",
+							"memory": "41354754"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "gcs-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "manifest-tool-local-pusher",
+							"readOnly": true,
+							"mountPath": "/secrets/manifest-tool"
+						},
+						{
+							"name": "osde2e-common",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-common"
+						},
+						{
+							"name": "osde2e-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-credentials"
+						},
+						{
+							"name": "osde2e-hypershift-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-hypershift-credentials"
+						},
+						{
+							"name": "pull-secret",
+							"readOnly": true,
+							"mountPath": "/etc/pull-secret"
+						},
+						{
+							"name": "result-aggregator",
+							"readOnly": true,
+							"mountPath": "/etc/report"
+						},
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "tools",
+							"mountPath": "/tools"
+						},
+						{
+							"name": "code",
+							"mountPath": "/home/prow/go"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "FallbackToLogsOnError",
+					"imagePullPolicy": "Always",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				},
+				{
+					"name": "sidecar",
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca",
+					"env": [
+						{
+							"name": "JOB_SPEC",
+							"value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+						},
+						{
+							"name": "SIDECAR_OPTIONS",
+							"value": "{\"gcs_options\":{\"items\":[\"/logs/artifacts\"],\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"],\"gcs_credentials_file\":\"/secrets/gcs/service-account.json\",\"dry_run\":false},\"entries\":[{\"args\":[\"ci-operator\",\"--gcs-upload-secret=/secrets/gcs/service-account.json\",\"--image-import-pull-secret=/etc/pull-secret/.dockerconfigjson\",\"--report-credentials-file=/etc/report/credentials\",\"--secret-dir=/secrets/osde2e-common\",\"--secret-dir=/secrets/osde2e-credentials\",\"--secret-dir=/secrets/osde2e-hypershift-credentials\",\"--target=hypershift-pr-check\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}],\"censoring_options\":{\"secret_directories\":[\"/secrets/manifest-tool\",\"/secrets/osde2e-common\",\"/secrets/osde2e-credentials\",\"/secrets/osde2e-hypershift-credentials\",\"/etc/pull-secret\",\"/etc/report\"]}}"
+						}
+					],
+					"resources": {
+						"limits": {
+							"memory": "2Gi"
+						},
+						"requests": {
+							"cpu": "100m",
+							"memory": "250Mi"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "gcs-credentials",
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "manifest-tool-local-pusher",
+							"readOnly": true,
+							"mountPath": "/secrets/manifest-tool"
+						},
+						{
+							"name": "osde2e-common",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-common"
+						},
+						{
+							"name": "osde2e-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-credentials"
+						},
+						{
+							"name": "osde2e-hypershift-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-hypershift-credentials"
+						},
+						{
+							"name": "pull-secret",
+							"readOnly": true,
+							"mountPath": "/etc/pull-secret"
+						},
+						{
+							"name": "result-aggregator",
+							"readOnly": true,
+							"mountPath": "/etc/report"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"readOnly": true,
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+						}
+					],
+					"terminationMessagePath": "/dev/termination-log",
+					"terminationMessagePolicy": "FallbackToLogsOnError",
+					"imagePullPolicy": "IfNotPresent",
+					"securityContext": {
+						"capabilities": {
+							"drop": [
+								"ALL"
+							]
+						},
+						"runAsUser": 1000980000,
+						"runAsNonRoot": true,
+						"allowPrivilegeEscalation": false
+					}
+				}
+			],
+			"restartPolicy": "Never",
+			"terminationGracePeriodSeconds": 4500,
+			"dnsPolicy": "ClusterFirst",
+			"nodeSelector": {
+				"ci-workload": "prowjobs"
+			},
+			"serviceAccountName": "ci-operator",
+			"serviceAccount": "ci-operator",
+			"nodeName": "ip-10-29-193-208.ec2.internal",
+			"securityContext": {
+				"seLinuxOptions": {
+					"level": "s0:c31,c25"
+				},
+				"fsGroup": 1000980000,
+				"seccompProfile": {
+					"type": "RuntimeDefault"
+				}
+			},
+			"imagePullSecrets": [
+				{
+					"name": "ci-operator-dockercfg-wk62n"
+				}
+			],
+			"affinity": {
+				"nodeAffinity": {
+					"requiredDuringSchedulingIgnoredDuringExecution": {
+						"nodeSelectorTerms": [
+							{
+								"matchExpressions": [
+									{
+										"key": "kubernetes.io/hostname",
+										"operator": "NotIn",
+										"values": [
+											"ip-10-29-193-51.ec2.internal"
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			"schedulerName": "default-scheduler",
+			"tolerations": [
+				{
+					"key": "node.kubernetes.io/not-ready",
+					"operator": "Exists",
+					"effect": "NoExecute",
+					"tolerationSeconds": 300
+				},
+				{
+					"key": "node.kubernetes.io/unreachable",
+					"operator": "Exists",
+					"effect": "NoExecute",
+					"tolerationSeconds": 300
+				},
+				{
+					"key": "node.kubernetes.io/memory-pressure",
+					"operator": "Exists",
+					"effect": "NoSchedule"
+				},
+				{
+					"key": "node-role.kubernetes.io/ci-prowjobs-worker",
+					"operator": "Exists",
+					"effect": "NoSchedule"
+				}
+			],
+			"priority": 0,
+			"runtimeClassName": "ci-scheduler-runtime-prowjobs",
+			"enableServiceLinks": true,
+			"preemptionPolicy": "PreemptLowerPriority"
+		},
+		"status": {
+			"phase": "Failed",
+			"conditions": [
+				{
+					"type": "PodReadyToStartContainers",
+					"status": "False",
+					"lastProbeTime": null,
+					"lastTransitionTime": "2025-06-03T08:20:26Z"
+				},
+				{
+					"type": "Initialized",
+					"status": "True",
+					"lastProbeTime": null,
+					"lastTransitionTime": "2025-06-03T08:06:24Z"
+				},
+				{
+					"type": "Ready",
+					"status": "False",
+					"lastProbeTime": null,
+					"lastTransitionTime": "2025-06-03T08:20:24Z",
+					"reason": "PodFailed"
+				},
+				{
+					"type": "ContainersReady",
+					"status": "False",
+					"lastProbeTime": null,
+					"lastTransitionTime": "2025-06-03T08:20:24Z",
+					"reason": "PodFailed"
+				},
+				{
+					"type": "PodScheduled",
+					"status": "True",
+					"lastProbeTime": null,
+					"lastTransitionTime": "2025-06-03T08:06:08Z"
+				}
+			],
+			"hostIP": "10.29.193.208",
+			"hostIPs": [
+				{
+					"ip": "10.29.193.208"
+				}
+			],
+			"podIP": "10.130.80.132",
+			"podIPs": [
+				{
+					"ip": "10.130.80.132"
+				}
+			],
+			"startTime": "2025-06-03T08:06:08Z",
+			"initContainerStatuses": [
+				{
+					"name": "ci-scheduling-dns-wait",
+					"state": {
+						"terminated": {
+							"exitCode": 0,
+							"reason": "Completed",
+							"startedAt": "2025-06-03T08:06:09Z",
+							"finishedAt": "2025-06-03T08:06:10Z",
+							"containerID": "cri-o://f5ac703539d4332b3a04dca0917642bd5ec59894629db40afa7f9c83c25c60dc"
+						}
+					},
+					"lastState": {},
+					"ready": true,
+					"restartCount": 0,
+					"image": "registry.access.redhat.com/ubi8:latest",
+					"imageID": "registry.access.redhat.com/ubi8@sha256:244e9858f9d8a2792a3dceb850b4fa8fdbd67babebfde42587bfa919d5d1ecef",
+					"containerID": "cri-o://f5ac703539d4332b3a04dca0917642bd5ec59894629db40afa7f9c83c25c60dc",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				},
+				{
+					"name": "clonerefs",
+					"state": {
+						"terminated": {
+							"exitCode": 0,
+							"reason": "Completed",
+							"startedAt": "2025-06-03T08:06:11Z",
+							"finishedAt": "2025-06-03T08:06:22Z",
+							"containerID": "cri-o://e3c686f414f1b1ba429430cc4af8a86d7df48cda0f3a957850dd8ae771c1f287"
+						}
+					},
+					"lastState": {},
+					"ready": true,
+					"restartCount": 0,
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca",
+					"imageID": "us-docker.pkg.dev/k8s-infra-prow/images/clonerefs@sha256:79965e1a4e0df7033eae23141a5a06353aa3e54e50d5f967570bedf47de56d95",
+					"containerID": "cri-o://e3c686f414f1b1ba429430cc4af8a86d7df48cda0f3a957850dd8ae771c1f287",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "code",
+							"mountPath": "/home/prow/go"
+						},
+						{
+							"name": "clonerefs-tmp",
+							"mountPath": "/tmp"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				},
+				{
+					"name": "initupload",
+					"state": {
+						"terminated": {
+							"exitCode": 0,
+							"reason": "Completed",
+							"startedAt": "2025-06-03T08:06:22Z",
+							"finishedAt": "2025-06-03T08:06:23Z",
+							"containerID": "cri-o://222fb8ebd803fa271a2f74c41f89467d54745af781fa141f0e9baaf8051fcdd3"
+						}
+					},
+					"lastState": {},
+					"ready": true,
+					"restartCount": 0,
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca",
+					"imageID": "us-docker.pkg.dev/k8s-infra-prow/images/initupload@sha256:c6bdc7dc43a31713eb06cc68ca1bcbffa55c041dea7f39678ecb71d875b20427",
+					"containerID": "cri-o://222fb8ebd803fa271a2f74c41f89467d54745af781fa141f0e9baaf8051fcdd3",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "gcs-credentials",
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				},
+				{
+					"name": "place-entrypoint",
+					"state": {
+						"terminated": {
+							"exitCode": 0,
+							"reason": "Completed",
+							"startedAt": "2025-06-03T08:06:23Z",
+							"finishedAt": "2025-06-03T08:06:23Z",
+							"containerID": "cri-o://c2bcfdd4e6fd92cd699ae818abfa2cf6ccaf55deb44261745478a1d4ac1c6e7a"
+						}
+					},
+					"lastState": {},
+					"ready": true,
+					"restartCount": 0,
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+					"imageID": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint@sha256:13c0c2e1942fa0bf306732422af474f7b68957f6328d9225bf39fd88095366df",
+					"containerID": "cri-o://c2bcfdd4e6fd92cd699ae818abfa2cf6ccaf55deb44261745478a1d4ac1c6e7a",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "tools",
+							"mountPath": "/tools"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				}
+			],
+			"containerStatuses": [
+				{
+					"name": "sidecar",
+					"state": {
+						"terminated": {
+							"exitCode": 0,
+							"reason": "Completed",
+							"startedAt": "2025-06-03T08:06:25Z",
+							"finishedAt": "2025-06-03T08:20:24Z",
+							"containerID": "cri-o://3c1aaea1bd70c1dc9bd3915a0304cb8c0229a210affa3c209052b2479036a0a1"
+						}
+					},
+					"lastState": {},
+					"ready": false,
+					"restartCount": 0,
+					"image": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca",
+					"imageID": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar@sha256:23ff6c7e094562a4a65921f68192dc10b2ab063821a8e1a754da77fe346ea02b",
+					"containerID": "cri-o://3c1aaea1bd70c1dc9bd3915a0304cb8c0229a210affa3c209052b2479036a0a1",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "gcs-credentials",
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "manifest-tool-local-pusher",
+							"mountPath": "/secrets/manifest-tool",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-common",
+							"mountPath": "/secrets/osde2e-common",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-credentials",
+							"mountPath": "/secrets/osde2e-credentials",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-hypershift-credentials",
+							"mountPath": "/secrets/osde2e-hypershift-credentials",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "pull-secret",
+							"mountPath": "/etc/pull-secret",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "result-aggregator",
+							"mountPath": "/etc/report",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				},
+				{
+					"name": "test",
+					"state": {
+						"terminated": {
+							"exitCode": 1,
+							"reason": "Error",
+							"message": "ster_name=\"osde2e-yo5qr\" aws_region=\"us-west-2\"\n2025/06/03 08:20:23 e2e.go:80: Failed to set up or retrieve cluster: could not launch cluster: create cluster failed: create vpc failed: failed to perform terraform apply: error running terraform apply: exit status 1\n\nError: creating EC2 EIP: AddressLimitExceeded: The maximum number of addresses has been reached.\n\tstatus code: 400, request id: 3e5ef0ff-d0a3-41ff-a2cd-e4d710753074\n\n  with module.vpc.aws_eip.nat[0],\n  on .terraform/modules/vpc/main.tf line 1041, in resource \"aws_eip\" \"nat\":\n1041: resource \"aws_eip\" \"nat\" {\n\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:425: Failed to generate helper object to perform cleanup operations, deleting cluster: true\n2025/06/03 08:20:23 e2e.go:451: Cluster ID is empty, unable to destroy cluster\n2025/06/03 08:20:23 e2e.go:276: OSDE2E failed: unable to generate helper object for cleanup: error generating restconfig: invalid configuration: no configuration has been provided, try setting KUBERNETES_MASTER environment variable\n{\"component\":\"entrypoint\",\"error\":\"wrapped process failed: exit status 1\",\"file\":\"sigs.k8s.io/prow/pkg/entrypoint/run.go:84\",\"func\":\"sigs.k8s.io/prow/pkg/entrypoint.Options.internalRun\",\"level\":\"error\",\"msg\":\"Error executing test process\",\"severity\":\"error\",\"time\":\"2025-06-03T08:20:23Z\"}\n--- \n\u001b[36mINFO\u001b[0m[2025-06-03T08:20:24Z] Reporting job state 'failed' with reason 'executing_graph:step_failed:running_pod' \n{\"component\":\"entrypoint\",\"error\":\"wrapped process failed: exit status 1\",\"file\":\"sigs.k8s.io/prow/pkg/entrypoint/run.go:84\",\"func\":\"sigs.k8s.io/prow/pkg/entrypoint.Options.internalRun\",\"level\":\"error\",\"msg\":\"Error executing test process\",\"severity\":\"error\",\"time\":\"2025-06-03T08:20:24Z\"}\n",
+							"startedAt": "2025-06-03T08:06:25Z",
+							"finishedAt": "2025-06-03T08:20:24Z",
+							"containerID": "cri-o://5dec58a8cab1126d6b452fbcb2d580d83cc340410ffc72646bdf7220b55aeeb7"
+						}
+					},
+					"lastState": {},
+					"ready": false,
+					"restartCount": 0,
+					"image": "image-registry.openshift-image-registry.svc:5000/ci/ci-operator@sha256:2b4b458e9eb226b45de4cf4101e3d5219bb9ce61e20bad968954eb3dd68abc1f",
+					"imageID": "image-registry.openshift-image-registry.svc:5000/ci/ci-operator@sha256:2b4b458e9eb226b45de4cf4101e3d5219bb9ce61e20bad968954eb3dd68abc1f",
+					"containerID": "cri-o://5dec58a8cab1126d6b452fbcb2d580d83cc340410ffc72646bdf7220b55aeeb7",
+					"started": false,
+					"volumeMounts": [
+						{
+							"name": "gcs-credentials",
+							"mountPath": "/secrets/gcs",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "manifest-tool-local-pusher",
+							"mountPath": "/secrets/manifest-tool",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-common",
+							"mountPath": "/secrets/osde2e-common",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-credentials",
+							"mountPath": "/secrets/osde2e-credentials",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "osde2e-hypershift-credentials",
+							"mountPath": "/secrets/osde2e-hypershift-credentials",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "pull-secret",
+							"mountPath": "/etc/pull-secret",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "result-aggregator",
+							"mountPath": "/etc/report",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						},
+						{
+							"name": "logs",
+							"mountPath": "/logs"
+						},
+						{
+							"name": "tools",
+							"mountPath": "/tools"
+						},
+						{
+							"name": "code",
+							"mountPath": "/home/prow/go"
+						},
+						{
+							"name": "kube-api-access-zfqtz",
+							"mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+							"readOnly": true,
+							"recursiveReadOnly": "Disabled"
+						}
+					]
+				}
+			],
+			"qosClass": "Burstable"
+		}
+	},
+	"events": [
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d0f0e11123",
+				"namespace": "ci",
+				"uid": "d01431fb-c09e-49ae-b817-2557f82bf5a5",
+				"resourceVersion": "4322263239",
+				"creationTimestamp": "2025-06-03T08:06:08Z",
+				"managedFields": [
+					{
+						"manager": "kube-scheduler",
+						"operation": "Update",
+						"apiVersion": "events.k8s.io/v1",
+						"time": "2025-06-03T08:06:08Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:action": {},
+							"f:eventTime": {},
+							"f:note": {},
+							"f:reason": {},
+							"f:regarding": {},
+							"f:reportingController": {},
+							"f:reportingInstance": {},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263235"
+			},
+			"reason": "Scheduled",
+			"message": "Successfully assigned ci/e529cf14-230a-4224-9b0f-1b6998f35cae to ip-10-29-193-208.ec2.internal",
+			"source": {},
+			"firstTimestamp": null,
+			"lastTimestamp": null,
+			"type": "Normal",
+			"eventTime": "2025-06-03T08:06:08.604741Z",
+			"action": "Binding",
+			"reportingComponent": "default-scheduler",
+			"reportingInstance": "default-scheduler-ip-10-29-193-219"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d11636047d",
+				"namespace": "ci",
+				"uid": "dc01fb61-873c-4633-ade7-843341069ce2",
+				"resourceVersion": "4322263275",
+				"creationTimestamp": "2025-06-03T08:06:09Z",
+				"managedFields": [
+					{
+						"manager": "multus-daemon",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:09Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:source": {
+								"f:component": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263245"
+			},
+			"reason": "AddedInterface",
+			"message": "Add eth0 [10.130.80.132/23] from ovn-kubernetes",
+			"source": {
+				"component": "multus"
+			},
+			"firstTimestamp": "2025-06-03T08:06:09Z",
+			"lastTimestamp": "2025-06-03T08:06:09Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "multus",
+			"reportingInstance": ""
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d117dca2b2",
+				"namespace": "ci",
+				"uid": "7f462b71-f2b9-43f2-8b45-86549793eed7",
+				"resourceVersion": "4322263277",
+				"creationTimestamp": "2025-06-03T08:06:09Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:09Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+			},
+			"reason": "Pulling",
+			"message": "Pulling image \"registry.access.redhat.com/ubi8\"",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:09Z",
+			"lastTimestamp": "2025-06-03T08:06:09Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d1297ad40d",
+				"namespace": "ci",
+				"uid": "731bfb06-6db4-4eec-ab11-e8abee425815",
+				"resourceVersion": "4322263293",
+				"creationTimestamp": "2025-06-03T08:06:09Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:09Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+			},
+			"reason": "Pulled",
+			"message": "Successfully pulled image \"registry.access.redhat.com/ubi8\" in 295ms (295ms including waiting). Image size: 212696314 bytes.",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:09Z",
+			"lastTimestamp": "2025-06-03T08:06:09Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d12edb9346",
+				"namespace": "ci",
+				"uid": "b9dd090b-401f-4cf3-9c3f-898d97a67e2f",
+				"resourceVersion": "4322263301",
+				"creationTimestamp": "2025-06-03T08:06:09Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:09Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+			},
+			"reason": "Created",
+			"message": "Created container: ci-scheduling-dns-wait",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:09Z",
+			"lastTimestamp": "2025-06-03T08:06:09Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d12f9c5f92",
+				"namespace": "ci",
+				"uid": "d83bf1bf-1f0e-4b9c-9ff8-fd5cee0113bd",
+				"resourceVersion": "4322263304",
+				"creationTimestamp": "2025-06-03T08:06:09Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:09Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+			},
+			"reason": "Started",
+			"message": "Started container ci-scheduling-dns-wait",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:09Z",
+			"lastTimestamp": "2025-06-03T08:06:09Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d1a8d952d8",
+				"namespace": "ci",
+				"uid": "a3b998e0-aa43-44c1-bef1-652d4b6b6e13",
+				"resourceVersion": "4322263448",
+				"creationTimestamp": "2025-06-03T08:06:11Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:11Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{clonerefs}"
+			},
+			"reason": "Pulled",
+			"message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\" already present on machine",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:11Z",
+			"lastTimestamp": "2025-06-03T08:06:11Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d1b26bb772",
+				"namespace": "ci",
+				"uid": "60de2592-8d61-43a2-bfd9-dc19ff63cc22",
+				"resourceVersion": "4322263473",
+				"creationTimestamp": "2025-06-03T08:06:11Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:11Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{clonerefs}"
+			},
+			"reason": "Created",
+			"message": "Created container: clonerefs",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:11Z",
+			"lastTimestamp": "2025-06-03T08:06:11Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d1b3404585",
+				"namespace": "ci",
+				"uid": "f4340f8e-ae90-41de-913f-798ee1a37040",
+				"resourceVersion": "4322263475",
+				"creationTimestamp": "2025-06-03T08:06:11Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:11Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{clonerefs}"
+			},
+			"reason": "Started",
+			"message": "Started container clonerefs",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:11Z",
+			"lastTimestamp": "2025-06-03T08:06:11Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d43d30cdd5",
+				"namespace": "ci",
+				"uid": "1887e39f-3930-4286-b7eb-d790899af1c5",
+				"resourceVersion": "4322264016",
+				"creationTimestamp": "2025-06-03T08:06:22Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:22Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{initupload}"
+			},
+			"reason": "Pulled",
+			"message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\" already present on machine",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:22Z",
+			"lastTimestamp": "2025-06-03T08:06:22Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d445b41577",
+				"namespace": "ci",
+				"uid": "9853cb48-1d2c-43b2-b02f-39e98d6995aa",
+				"resourceVersion": "4322264024",
+				"creationTimestamp": "2025-06-03T08:06:22Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:22Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{initupload}"
+			},
+			"reason": "Created",
+			"message": "Created container: initupload",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:22Z",
+			"lastTimestamp": "2025-06-03T08:06:22Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d44682666b",
+				"namespace": "ci",
+				"uid": "aa8cffc8-00ab-4219-9664-c3da32ccd3dc",
+				"resourceVersion": "4322264025",
+				"creationTimestamp": "2025-06-03T08:06:22Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:22Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{initupload}"
+			},
+			"reason": "Started",
+			"message": "Started container initupload",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:22Z",
+			"lastTimestamp": "2025-06-03T08:06:22Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4795d88fd",
+				"namespace": "ci",
+				"uid": "828262d9-8ed7-4408-b6f1-4e6419ab5170",
+				"resourceVersion": "4322264068",
+				"creationTimestamp": "2025-06-03T08:06:23Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:23Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{place-entrypoint}"
+			},
+			"reason": "Pulled",
+			"message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\" already present on machine",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:23Z",
+			"lastTimestamp": "2025-06-03T08:06:23Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d48374936b",
+				"namespace": "ci",
+				"uid": "d161e74b-0fbc-4632-9090-3d73ed6c24eb",
+				"resourceVersion": "4322264074",
+				"creationTimestamp": "2025-06-03T08:06:23Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:23Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{place-entrypoint}"
+			},
+			"reason": "Created",
+			"message": "Created container: place-entrypoint",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:23Z",
+			"lastTimestamp": "2025-06-03T08:06:23Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d48429b148",
+				"namespace": "ci",
+				"uid": "e5bc8342-c805-4a23-8ead-5d7d84203a91",
+				"resourceVersion": "4322264076",
+				"creationTimestamp": "2025-06-03T08:06:23Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:23Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.initContainers{place-entrypoint}"
+			},
+			"reason": "Started",
+			"message": "Started container place-entrypoint",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:23Z",
+			"lastTimestamp": "2025-06-03T08:06:23Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4b58dead8",
+				"namespace": "ci",
+				"uid": "a053030b-b714-48c6-bcd8-4f74d2f443ae",
+				"resourceVersion": "4322264105",
+				"creationTimestamp": "2025-06-03T08:06:24Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:24Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{test}"
+			},
+			"reason": "Pulling",
+			"message": "Pulling image \"image-registry.openshift-image-registry.svc:5000/ci/ci-operator@sha256:2b4b458e9eb226b45de4cf4101e3d5219bb9ce61e20bad968954eb3dd68abc1f\"",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:24Z",
+			"lastTimestamp": "2025-06-03T08:06:24Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4c8fc7c30",
+				"namespace": "ci",
+				"uid": "ad741717-628a-44b6-8065-aeb3d5dede72",
+				"resourceVersion": "4322264118",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{test}"
+			},
+			"reason": "Pulled",
+			"message": "Successfully pulled image \"image-registry.openshift-image-registry.svc:5000/ci/ci-operator@sha256:2b4b458e9eb226b45de4cf4101e3d5219bb9ce61e20bad968954eb3dd68abc1f\" in 325ms (325ms including waiting). Image size: 380239441 bytes.",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4d187435b",
+				"namespace": "ci",
+				"uid": "9c142356-5f9a-40d1-b78d-a92dd778b33c",
+				"resourceVersion": "4322264129",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{test}"
+			},
+			"reason": "Created",
+			"message": "Created container: test",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4d23adb40",
+				"namespace": "ci",
+				"uid": "8794e115-b82f-41f7-a260-46cacbe48c54",
+				"resourceVersion": "4322264130",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{test}"
+			},
+			"reason": "Started",
+			"message": "Started container test",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4d2456da5",
+				"namespace": "ci",
+				"uid": "7c3e7147-ff1f-4f03-9aec-794f748f655e",
+				"resourceVersion": "4322264131",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{sidecar}"
+			},
+			"reason": "Pulled",
+			"message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\" already present on machine",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4d9fad2cb",
+				"namespace": "ci",
+				"uid": "400b52e6-8711-493d-89bb-0109789e5e95",
+				"resourceVersion": "4322264150",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{sidecar}"
+			},
+			"reason": "Created",
+			"message": "Created container: sidecar",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		},
+		{
+			"metadata": {
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae.184579d4dab3f79e",
+				"namespace": "ci",
+				"uid": "f00ab6d8-b215-466d-8479-dde2d1205b30",
+				"resourceVersion": "4322264157",
+				"creationTimestamp": "2025-06-03T08:06:25Z",
+				"managedFields": [
+					{
+						"manager": "kubelet",
+						"operation": "Update",
+						"apiVersion": "v1",
+						"time": "2025-06-03T08:06:25Z",
+						"fieldsType": "FieldsV1",
+						"fieldsV1": {
+							"f:count": {},
+							"f:firstTimestamp": {},
+							"f:involvedObject": {},
+							"f:lastTimestamp": {},
+							"f:message": {},
+							"f:reason": {},
+							"f:reportingComponent": {},
+							"f:reportingInstance": {},
+							"f:source": {
+								"f:component": {},
+								"f:host": {}
+							},
+							"f:type": {}
+						}
+					}
+				]
+			},
+			"involvedObject": {
+				"kind": "Pod",
+				"namespace": "ci",
+				"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+				"uid": "4e389f68-46e3-4b48-8af8-e88b04d7a3ff",
+				"apiVersion": "v1",
+				"resourceVersion": "4322263237",
+				"fieldPath": "spec.containers{sidecar}"
+			},
+			"reason": "Started",
+			"message": "Started container sidecar",
+			"source": {
+				"component": "kubelet",
+				"host": "ip-10-29-193-208.ec2.internal"
+			},
+			"firstTimestamp": "2025-06-03T08:06:25Z",
+			"lastTimestamp": "2025-06-03T08:06:25Z",
+			"count": 1,
+			"type": "Normal",
+			"eventTime": null,
+			"reportingComponent": "kubelet",
+			"reportingInstance": "ip-10-29-193-208.ec2.internal"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="prowjob-junit" tests="1" skipped="0" failures="0" time="838">
+  <testcase name="Job run should complete before timeout" time="838">
+  </testcase>
+</testsuite>

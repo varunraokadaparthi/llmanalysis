@@ -1,0 +1,65 @@
+Environment setup
+# Final SHA: 
+# Total runtime: 0s
+# Cloning openshift/osde2e at main(37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788)
+# Checking out pulls:
+#	2957(f4ba56e6dc644be9526d1905280be83b3be2a4a5)
+$ PWD=/  mkdir -p /home/prow/go/src/github.com/openshift/osde2e (runtime: 788.449µs)
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git init (runtime: 3.33462ms)
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/prow/go/src/github.com/openshift/osde2e/.git/
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git config user.name ci-robot (runtime: 1.130817ms)
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git config user.email ci-robot@k8s.io (runtime: 1.091676ms)
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git fetch https://github.com/openshift/osde2e.git --tags --prune (runtime: 10.063413558s)
+From https://github.com/openshift/osde2e
+ * branch              HEAD       -> FETCH_HEAD
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git fetch https://github.com/openshift/osde2e.git 37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788 (runtime: 282.615472ms)
+From https://github.com/openshift/osde2e
+ * branch              37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788 -> FETCH_HEAD
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git checkout 37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788 (runtime: 40.726514ms)
+Note: switching to '37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 37f0f04b Merge pull request #2947 from ritmun/duplicate
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git branch --force main 37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788 (runtime: 1.616668ms)
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git checkout main (runtime: 10.025878ms)
+Switched to branch 'main'
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git fetch https://github.com/openshift/osde2e.git f4ba56e6dc644be9526d1905280be83b3be2a4a5 (runtime: 259.200258ms)
+From https://github.com/openshift/osde2e
+ * branch              f4ba56e6dc644be9526d1905280be83b3be2a4a5 -> FETCH_HEAD
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e GIT_AUTHOR_DATE=1747777969 GIT_COMMITTER_DATE=1747777969 git merge --no-ff f4ba56e6dc644be9526d1905280be83b3be2a4a5 (runtime: 25.073264ms)
+Merge made by the 'ort' strategy.
+ .tekton/fedramp-pull-request.yaml       | 596 ++++++++++++++++++++++++++++++-
+ .tekton/fedramp-push.yaml               | 597 +++++++++++++++++++++++++++++++-
+ .tekton/osde2e-main-pull-request.yaml   | 583 ++++++++++++++++++++++++++++++-
+ .tekton/osde2e-main-push.yaml           | 579 ++++++++++++++++++++++++++++++-
+ .tekton/sdn-migration-pull-request.yaml | 596 ++++++++++++++++++++++++++++++-
+ .tekton/sdn-migration-push.yaml         | 596 ++++++++++++++++++++++++++++++-
+ renovate.json                           |   3 +
+ 7 files changed, 3484 insertions(+), 66 deletions(-)
+$ PWD=/home/prow/go/src/github.com/openshift/osde2e  git submodule update --init --recursive (runtime: 16.402528ms)
+# Final SHA: 98a3408f7cfb4e2202657d8b564dfc7d59360d77
+# Total runtime: 10.70826815s

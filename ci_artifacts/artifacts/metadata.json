@@ -1,0 +1,13 @@
+{
+"revision": "1",
+"repo-commit": "",
+"repo": "openshift/osde2e",
+"repos": {
+"openshift/osde2e": "main:37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788,2957:f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+},
+"infra-commit": "",
+"job-version": "",
+"pod": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+"work-namespace": "ci-op-5d4njmst",
+"metadata": null
+}

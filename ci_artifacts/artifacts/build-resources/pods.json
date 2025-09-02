@@ -1,0 +1,3609 @@
+{
+  "metadata": {
+    "resourceVersion": "4322304557"
+  },
+  "items": [
+    {
+      "metadata": {
+        "name": "code-quality-checks",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "resourceVersion": "4322303068",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "labels": {
+          "OPENSHIFT_CI": "true",
+          "ci-workload": "tests",
+          "ci-workload-namespace": "ci-op-5d4njmst",
+          "ci.openshift.io/jobid": "050fa45b-78b6-4715-924d-0c2b5e0a7fb0",
+          "ci.openshift.io/jobname": "pull-ci-openshift-osde2e-main-code-quality-checks",
+          "ci.openshift.io/jobtype": "presubmit",
+          "ci.openshift.io/metadata.branch": "main",
+          "ci.openshift.io/metadata.org": "openshift",
+          "ci.openshift.io/metadata.repo": "osde2e",
+          "ci.openshift.io/metadata.target": "code-quality-checks",
+          "ci.openshift.io/metadata.variant": "",
+          "created-by-ci": "true"
+        },
+        "annotations": {
+          "ci-operator.openshift.io/container-sub-tests": "test",
+          "ci.openshift.io/job-spec": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-code-quality-checks\",\"buildid\":\"1929811827550588928\",\"prowjobid\":\"050fa45b-78b6-4715-924d-0c2b5e0a7fb0\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}",
+          "openshift.io/scc": "restricted-v2",
+          "seccomp.security.alpha.kubernetes.io/pod": "runtime/default"
+        },
+        "ownerReferences": [
+          {
+            "apiVersion": "image.openshift.io/v1",
+            "kind": "ImageStream",
+            "name": "pipeline",
+            "uid": "158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa"
+          }
+        ],
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  ".": {},
+                  "f:ci-operator.openshift.io/container-sub-tests": {},
+                  "f:ci.openshift.io/job-spec": {}
+                },
+                "f:labels": {
+                  ".": {},
+                  "f:OPENSHIFT_CI": {},
+                  "f:ci.openshift.io/jobid": {},
+                  "f:ci.openshift.io/jobname": {},
+                  "f:ci.openshift.io/jobtype": {},
+                  "f:ci.openshift.io/metadata.branch": {},
+                  "f:ci.openshift.io/metadata.org": {},
+                  "f:ci.openshift.io/metadata.repo": {},
+                  "f:ci.openshift.io/metadata.target": {},
+                  "f:ci.openshift.io/metadata.variant": {},
+                  "f:created-by-ci": {}
+                },
+                "f:ownerReferences": {
+                  ".": {},
+                  "k:{\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}": {}
+                }
+              },
+              "f:spec": {
+                "f:containers": {
+                  "k:{\"name\":\"sidecar\"}": {
+                    ".": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"JOB_SPEC\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"SIDECAR_OPTIONS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:limits": {
+                        ".": {},
+                        "f:memory": {}
+                      },
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/logs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/secrets/gcs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      }
+                    }
+                  },
+                  "k:{\"name\":\"test\"}": {
+                    ".": {},
+                    "f:command": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"ARTIFACT_DIR\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_ID\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"CI\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"ENTRYPOINT_OPTIONS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_COUNT\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_KEY_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_VALUE_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_NAME\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_SPEC\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_TYPE\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"OPENSHIFT_CI\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PROW_JOB_ID\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_BASE_REF\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_BASE_SHA\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_HEAD_REF\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_NUMBER\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_PULL_SHA\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_REFS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_TITLE\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"REPO_NAME\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"REPO_OWNER\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/logs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/tools\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      }
+                    }
+                  }
+                },
+                "f:dnsPolicy": {},
+                "f:enableServiceLinks": {},
+                "f:initContainers": {
+                  ".": {},
+                  "k:{\"name\":\"place-entrypoint\"}": {
+                    ".": {},
+                    "f:args": {},
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:limits": {
+                        ".": {},
+                        "f:memory": {}
+                      },
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/tools\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      }
+                    }
+                  }
+                },
+                "f:restartPolicy": {},
+                "f:schedulerName": {},
+                "f:securityContext": {},
+                "f:terminationGracePeriodSeconds": {},
+                "f:volumes": {
+                  ".": {},
+                  "k:{\"name\":\"gcs-credentials\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"logs\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"tools\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  }
+                }
+              }
+            }
+          },
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:19:49Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:status": {
+                "f:conditions": {
+                  ".": {},
+                  "k:{\"type\":\"PodScheduled\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:message": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  }
+                }
+              }
+            },
+            "subresource": "status"
+          }
+        ]
+      },
+      "spec": {
+        "volumes": [
+          {
+            "name": "logs",
+            "emptyDir": {}
+          },
+          {
+            "name": "tools",
+            "emptyDir": {}
+          },
+          {
+            "name": "gcs-credentials",
+            "secret": {
+              "secretName": "gce-sa-credentials-gcs-publisher",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "kube-api-access-t8qq6",
+            "projected": {
+              "sources": [
+                {
+                  "serviceAccountToken": {
+                    "expirationSeconds": 3607,
+                    "path": "token"
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "kube-root-ca.crt",
+                    "items": [
+                      {
+                        "key": "ca.crt",
+                        "path": "ca.crt"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "downwardAPI": {
+                    "items": [
+                      {
+                        "path": "namespace",
+                        "fieldRef": {
+                          "apiVersion": "v1",
+                          "fieldPath": "metadata.namespace"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "openshift-service-ca.crt",
+                    "items": [
+                      {
+                        "key": "service-ca.crt",
+                        "path": "service-ca.crt"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "defaultMode": 420
+            }
+          }
+        ],
+        "initContainers": [
+          {
+            "name": "ci-scheduling-dns-wait",
+            "image": "registry.access.redhat.com/ubi8",
+            "command": [
+              "/bin/sh",
+              "-c",
+              "declare -i T; until [[ \"$ret\" == \"0\" ]] || [[ \"$T\" -gt \"120\" ]]; do curl http://static.redhat.com/test/rhel-networkmanager.txt \u003e /dev/null; ret=$?; sleep 1; let \"T+=1\"; done"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "200Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "kube-api-access-t8qq6",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "imagePullPolicy": "Always",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          },
+          {
+            "name": "place-entrypoint",
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+            "args": [
+              "--copy-mode-only"
+            ],
+            "resources": {
+              "limits": {
+                "memory": "100Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "25Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "kube-api-access-t8qq6",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "test",
+            "image": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c",
+            "command": [
+              "/tools/entrypoint"
+            ],
+            "env": [
+              {
+                "name": "BUILD_ID",
+                "value": "1929811827550588928"
+              },
+              {
+                "name": "CI",
+                "value": "true"
+              },
+              {
+                "name": "JOB_NAME",
+                "value": "pull-ci-openshift-osde2e-main-code-quality-checks"
+              },
+              {
+                "name": "JOB_SPEC",
+                "value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-code-quality-checks\",\"buildid\":\"1929811827550588928\",\"prowjobid\":\"050fa45b-78b6-4715-924d-0c2b5e0a7fb0\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+              },
+              {
+                "name": "JOB_TYPE",
+                "value": "presubmit"
+              },
+              {
+                "name": "OPENSHIFT_CI",
+                "value": "true"
+              },
+              {
+                "name": "PROW_JOB_ID",
+                "value": "050fa45b-78b6-4715-924d-0c2b5e0a7fb0"
+              },
+              {
+                "name": "PULL_BASE_REF",
+                "value": "main"
+              },
+              {
+                "name": "PULL_BASE_SHA",
+                "value": "37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788"
+              },
+              {
+                "name": "PULL_HEAD_REF",
+                "value": "SDCICD-1561"
+              },
+              {
+                "name": "PULL_NUMBER",
+                "value": "2957"
+              },
+              {
+                "name": "PULL_PULL_SHA",
+                "value": "f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+              },
+              {
+                "name": "PULL_REFS",
+                "value": "main:37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788,2957:f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+              },
+              {
+                "name": "PULL_TITLE"
+              },
+              {
+                "name": "REPO_NAME",
+                "value": "osde2e"
+              },
+              {
+                "name": "REPO_OWNER",
+                "value": "openshift"
+              },
+              {
+                "name": "GIT_CONFIG_COUNT",
+                "value": "1"
+              },
+              {
+                "name": "GIT_CONFIG_KEY_0",
+                "value": "safe.directory"
+              },
+              {
+                "name": "GIT_CONFIG_VALUE_0",
+                "value": "*"
+              },
+              {
+                "name": "ENTRYPOINT_OPTIONS",
+                "value": "{\"timeout\":21600000000000,\"grace_period\":3600000000000,\"artifact_dir\":\"/logs/artifacts\",\"args\":[\"/bin/bash\",\"-c\",\"#!/bin/bash\\nset -eu\\nexport GOFLAGS=\\\"\\\"\\nexport HOME=$(mktemp -d)\\nexport REPORT_DIR=\\\"$ARTIFACT_DIR\\\"\\n\\nmake check\\n\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}"
+              },
+              {
+                "name": "ARTIFACT_DIR",
+                "value": "/logs/artifacts"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "6",
+                "memory": "1404M"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "kube-api-access-t8qq6",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          },
+          {
+            "name": "sidecar",
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca",
+            "env": [
+              {
+                "name": "JOB_SPEC",
+                "value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-code-quality-checks\",\"buildid\":\"1929811827550588928\",\"prowjobid\":\"050fa45b-78b6-4715-924d-0c2b5e0a7fb0\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+              },
+              {
+                "name": "SIDECAR_OPTIONS",
+                "value": "{\"gcs_options\":{\"items\":[\"/logs/artifacts\"],\"sub_dir\":\"artifacts/test\",\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"],\"gcs_credentials_file\":\"/secrets/gcs/service-account.json\",\"dry_run\":false},\"entries\":[{\"args\":[\"/bin/bash\",\"-c\",\"#!/bin/bash\\nset -eu\\nexport GOFLAGS=\\\"\\\"\\nexport HOME=$(mktemp -d)\\nexport REPORT_DIR=\\\"$ARTIFACT_DIR\\\"\\n\\nmake check\\n\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}],\"ignore_interrupts\":true,\"censoring_options\":{}}"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "memory": "2Gi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "250Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "gcs-credentials",
+                "mountPath": "/secrets/gcs"
+              },
+              {
+                "name": "kube-api-access-t8qq6",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          }
+        ],
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 30,
+        "dnsPolicy": "ClusterFirst",
+        "nodeSelector": {
+          "ci-workload": "tests"
+        },
+        "serviceAccountName": "default",
+        "serviceAccount": "default",
+        "securityContext": {
+          "seLinuxOptions": {
+            "level": "s0:c66,c50"
+          },
+          "fsGroup": 1004390000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "imagePullSecrets": [
+          {
+            "name": "default-dockercfg-xxxvd"
+          }
+        ],
+        "affinity": {
+          "nodeAffinity": {
+            "requiredDuringSchedulingIgnoredDuringExecution": {
+              "nodeSelectorTerms": [
+                {
+                  "matchExpressions": [
+                    {
+                      "key": "kubernetes.io/hostname",
+                      "operator": "NotIn",
+                      "values": [
+                        "ip-10-29-193-190.ec2.internal"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "schedulerName": "default-scheduler",
+        "tolerations": [
+          {
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/memory-pressure",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          },
+          {
+            "key": "node-role.kubernetes.io/ci-tests-worker",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ],
+        "priority": 0,
+        "runtimeClassName": "ci-scheduler-runtime-tests",
+        "enableServiceLinks": true,
+        "preemptionPolicy": "PreemptLowerPriority",
+        "overhead": {
+          "cpu": "300m",
+          "memory": "600Mi"
+        }
+      },
+      "status": {
+        "phase": "Pending",
+        "conditions": [
+          {
+            "type": "PodScheduled",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:18Z",
+            "reason": "Unschedulable",
+            "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 Insufficient memory, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling."
+          }
+        ],
+        "qosClass": "Burstable"
+      }
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "resourceVersion": "4322304553",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "labels": {
+          "OPENSHIFT_CI": "true",
+          "ci-workload": "tests",
+          "ci-workload-namespace": "ci-op-5d4njmst",
+          "ci.openshift.io/jobid": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+          "ci.openshift.io/jobname": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+          "ci.openshift.io/jobtype": "presubmit",
+          "ci.openshift.io/metadata.branch": "main",
+          "ci.openshift.io/metadata.org": "openshift",
+          "ci.openshift.io/metadata.repo": "osde2e",
+          "ci.openshift.io/metadata.target": "hypershift-pr-check",
+          "ci.openshift.io/metadata.variant": "",
+          "created-by-ci": "true"
+        },
+        "annotations": {
+          "ci-operator.openshift.io/container-sub-tests": "test",
+          "ci.openshift.io/job-spec": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}",
+          "k8s.ovn.org/pod-networks": "{\"default\":{\"ip_addresses\":[\"10.130.55.42/23\"],\"mac_address\":\"0a:58:0a:82:37:2a\",\"gateway_ips\":[\"10.130.54.1\"],\"routes\":[{\"dest\":\"10.128.0.0/14\",\"nextHop\":\"10.130.54.1\"},{\"dest\":\"172.30.0.0/16\",\"nextHop\":\"10.130.54.1\"},{\"dest\":\"169.254.169.5/32\",\"nextHop\":\"10.130.54.1\"},{\"dest\":\"100.64.0.0/16\",\"nextHop\":\"10.130.54.1\"}],\"ip_address\":\"10.130.55.42/23\",\"gateway_ip\":\"10.130.54.1\",\"role\":\"primary\"}}",
+          "k8s.v1.cni.cncf.io/network-status": "[{\n    \"name\": \"ovn-kubernetes\",\n    \"interface\": \"eth0\",\n    \"ips\": [\n        \"10.130.55.42\"\n    ],\n    \"mac\": \"0a:58:0a:82:37:2a\",\n    \"default\": true,\n    \"dns\": {}\n}]",
+          "openshift.io/scc": "restricted-v2",
+          "seccomp.security.alpha.kubernetes.io/pod": "runtime/default"
+        },
+        "ownerReferences": [
+          {
+            "apiVersion": "image.openshift.io/v1",
+            "kind": "ImageStream",
+            "name": "pipeline",
+            "uid": "158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa"
+          }
+        ],
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  ".": {},
+                  "f:ci-operator.openshift.io/container-sub-tests": {},
+                  "f:ci.openshift.io/job-spec": {}
+                },
+                "f:labels": {
+                  ".": {},
+                  "f:OPENSHIFT_CI": {},
+                  "f:ci.openshift.io/jobid": {},
+                  "f:ci.openshift.io/jobname": {},
+                  "f:ci.openshift.io/jobtype": {},
+                  "f:ci.openshift.io/metadata.branch": {},
+                  "f:ci.openshift.io/metadata.org": {},
+                  "f:ci.openshift.io/metadata.repo": {},
+                  "f:ci.openshift.io/metadata.target": {},
+                  "f:ci.openshift.io/metadata.variant": {},
+                  "f:created-by-ci": {}
+                },
+                "f:ownerReferences": {
+                  ".": {},
+                  "k:{\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}": {}
+                }
+              },
+              "f:spec": {
+                "f:containers": {
+                  "k:{\"name\":\"sidecar\"}": {
+                    ".": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"JOB_SPEC\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"SIDECAR_OPTIONS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:limits": {
+                        ".": {},
+                        "f:memory": {}
+                      },
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/logs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/secrets/gcs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-common\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-credentials\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-hypershift-credentials\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      }
+                    }
+                  },
+                  "k:{\"name\":\"test\"}": {
+                    ".": {},
+                    "f:command": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"ARTIFACT_DIR\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_ID\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"CI\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"ENTRYPOINT_OPTIONS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_COUNT\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_KEY_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"GIT_CONFIG_VALUE_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_NAME\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_SPEC\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"JOB_TYPE\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"OPENSHIFT_CI\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PROW_JOB_ID\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_BASE_REF\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_BASE_SHA\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_HEAD_REF\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_NUMBER\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_PULL_SHA\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_REFS\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_TITLE\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"REPO_NAME\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"REPO_OWNER\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/logs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/tools\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-common\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-credentials\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/usr/local/osde2e-hypershift-credentials\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      }
+                    }
+                  }
+                },
+                "f:dnsPolicy": {},
+                "f:enableServiceLinks": {},
+                "f:initContainers": {
+                  ".": {},
+                  "k:{\"name\":\"place-entrypoint\"}": {
+                    ".": {},
+                    "f:args": {},
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:limits": {
+                        ".": {},
+                        "f:memory": {}
+                      },
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/tools\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      }
+                    }
+                  }
+                },
+                "f:restartPolicy": {},
+                "f:schedulerName": {},
+                "f:securityContext": {},
+                "f:terminationGracePeriodSeconds": {},
+                "f:volumes": {
+                  ".": {},
+                  "k:{\"name\":\"gcs-credentials\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"logs\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"test-secret\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"test-secret-2\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"test-secret-3\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"tools\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  }
+                }
+              }
+            }
+          },
+          {
+            "manager": "ip-10-29-193-9",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  "f:k8s.ovn.org/pod-networks": {}
+                }
+              }
+            },
+            "subresource": "status"
+          },
+          {
+            "manager": "multus-daemon",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  "f:k8s.v1.cni.cncf.io/network-status": {}
+                }
+              }
+            },
+            "subresource": "status"
+          },
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:20:23Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:status": {
+                "f:conditions": {
+                  "k:{\"type\":\"ContainersReady\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:message": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"Initialized\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"PodReadyToStartContainers\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"Ready\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:message": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  }
+                },
+                "f:containerStatuses": {},
+                "f:hostIP": {},
+                "f:hostIPs": {},
+                "f:initContainerStatuses": {},
+                "f:phase": {},
+                "f:podIP": {},
+                "f:podIPs": {
+                  ".": {},
+                  "k:{\"ip\":\"10.130.55.42\"}": {
+                    ".": {},
+                    "f:ip": {}
+                  }
+                },
+                "f:startTime": {}
+              }
+            },
+            "subresource": "status"
+          }
+        ]
+      },
+      "spec": {
+        "volumes": [
+          {
+            "name": "logs",
+            "emptyDir": {}
+          },
+          {
+            "name": "tools",
+            "emptyDir": {}
+          },
+          {
+            "name": "gcs-credentials",
+            "secret": {
+              "secretName": "gce-sa-credentials-gcs-publisher",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "test-secret",
+            "secret": {
+              "secretName": "osde2e-common",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "test-secret-2",
+            "secret": {
+              "secretName": "osde2e-credentials",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "test-secret-3",
+            "secret": {
+              "secretName": "osde2e-hypershift-credentials",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "kube-api-access-v6b96",
+            "projected": {
+              "sources": [
+                {
+                  "serviceAccountToken": {
+                    "expirationSeconds": 3607,
+                    "path": "token"
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "kube-root-ca.crt",
+                    "items": [
+                      {
+                        "key": "ca.crt",
+                        "path": "ca.crt"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "downwardAPI": {
+                    "items": [
+                      {
+                        "path": "namespace",
+                        "fieldRef": {
+                          "apiVersion": "v1",
+                          "fieldPath": "metadata.namespace"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "openshift-service-ca.crt",
+                    "items": [
+                      {
+                        "key": "service-ca.crt",
+                        "path": "service-ca.crt"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "defaultMode": 420
+            }
+          }
+        ],
+        "initContainers": [
+          {
+            "name": "ci-scheduling-dns-wait",
+            "image": "registry.access.redhat.com/ubi8",
+            "command": [
+              "/bin/sh",
+              "-c",
+              "declare -i T; until [[ \"$ret\" == \"0\" ]] || [[ \"$T\" -gt \"120\" ]]; do curl http://static.redhat.com/test/rhel-networkmanager.txt \u003e /dev/null; ret=$?; sleep 1; let \"T+=1\"; done"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "200Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "kube-api-access-v6b96",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "imagePullPolicy": "Always",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          },
+          {
+            "name": "place-entrypoint",
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+            "args": [
+              "--copy-mode-only"
+            ],
+            "resources": {
+              "limits": {
+                "memory": "100Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "25Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "test",
+            "image": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c",
+            "command": [
+              "/tools/entrypoint"
+            ],
+            "env": [
+              {
+                "name": "BUILD_ID",
+                "value": "1929811827588337664"
+              },
+              {
+                "name": "CI",
+                "value": "true"
+              },
+              {
+                "name": "JOB_NAME",
+                "value": "pull-ci-openshift-osde2e-main-hypershift-pr-check"
+              },
+              {
+                "name": "JOB_SPEC",
+                "value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+              },
+              {
+                "name": "JOB_TYPE",
+                "value": "presubmit"
+              },
+              {
+                "name": "OPENSHIFT_CI",
+                "value": "true"
+              },
+              {
+                "name": "PROW_JOB_ID",
+                "value": "e529cf14-230a-4224-9b0f-1b6998f35cae"
+              },
+              {
+                "name": "PULL_BASE_REF",
+                "value": "main"
+              },
+              {
+                "name": "PULL_BASE_SHA",
+                "value": "37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788"
+              },
+              {
+                "name": "PULL_HEAD_REF",
+                "value": "SDCICD-1561"
+              },
+              {
+                "name": "PULL_NUMBER",
+                "value": "2957"
+              },
+              {
+                "name": "PULL_PULL_SHA",
+                "value": "f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+              },
+              {
+                "name": "PULL_REFS",
+                "value": "main:37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788,2957:f4ba56e6dc644be9526d1905280be83b3be2a4a5"
+              },
+              {
+                "name": "PULL_TITLE"
+              },
+              {
+                "name": "REPO_NAME",
+                "value": "osde2e"
+              },
+              {
+                "name": "REPO_OWNER",
+                "value": "openshift"
+              },
+              {
+                "name": "GIT_CONFIG_COUNT",
+                "value": "1"
+              },
+              {
+                "name": "GIT_CONFIG_KEY_0",
+                "value": "safe.directory"
+              },
+              {
+                "name": "GIT_CONFIG_VALUE_0",
+                "value": "*"
+              },
+              {
+                "name": "ENTRYPOINT_OPTIONS",
+                "value": "{\"timeout\":21600000000000,\"grace_period\":3600000000000,\"artifact_dir\":\"/logs/artifacts\",\"args\":[\"/bin/bash\",\"-c\",\"#!/bin/bash\\nset -eu\\nexport GOFLAGS=\\\"\\\"\\nexport REPORT_DIR=\\\"$ARTIFACT_DIR\\\"\\nexport CONFIGS=\\\"hypershift\\\"\\nexport CHANNEL=\\\"candidate\\\"\\nexport INSTALL_LATEST_XY=\\\"4.15\\\"\\nexport SKIP_MUST_GATHER=\\\"true\\\"\\nexport SECRET_LOCATIONS=\\\"/usr/local/osde2e-common,/usr/local/osde2e-credentials,/usr/local/osde2e-hypershift-credentials\\\"\\n\\ngo mod tidy\\nmake build\\n\\nout/osde2e test --secret-locations ${SECRET_LOCATIONS} --configs ${CONFIGS}\\n\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}"
+              },
+              {
+                "name": "ARTIFACT_DIR",
+                "value": "/logs/artifacts"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "427200k"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "test-secret",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-common"
+              },
+              {
+                "name": "test-secret-2",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-credentials"
+              },
+              {
+                "name": "test-secret-3",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-hypershift-credentials"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          },
+          {
+            "name": "sidecar",
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca",
+            "env": [
+              {
+                "name": "JOB_SPEC",
+                "value": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}"
+              },
+              {
+                "name": "SIDECAR_OPTIONS",
+                "value": "{\"gcs_options\":{\"items\":[\"/logs/artifacts\"],\"sub_dir\":\"artifacts/test\",\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"],\"gcs_credentials_file\":\"/secrets/gcs/service-account.json\",\"dry_run\":false},\"entries\":[{\"args\":[\"/bin/bash\",\"-c\",\"#!/bin/bash\\nset -eu\\nexport GOFLAGS=\\\"\\\"\\nexport REPORT_DIR=\\\"$ARTIFACT_DIR\\\"\\nexport CONFIGS=\\\"hypershift\\\"\\nexport CHANNEL=\\\"candidate\\\"\\nexport INSTALL_LATEST_XY=\\\"4.15\\\"\\nexport SKIP_MUST_GATHER=\\\"true\\\"\\nexport SECRET_LOCATIONS=\\\"/usr/local/osde2e-common,/usr/local/osde2e-credentials,/usr/local/osde2e-hypershift-credentials\\\"\\n\\ngo mod tidy\\nmake build\\n\\nout/osde2e test --secret-locations ${SECRET_LOCATIONS} --configs ${CONFIGS}\\n\"],\"container_name\":\"test\",\"process_log\":\"/logs/process-log.txt\",\"marker_file\":\"/logs/marker-file.txt\",\"metadata_file\":\"/logs/artifacts/metadata.json\"}],\"ignore_interrupts\":true,\"censoring_options\":{\"secret_directories\":[\"/usr/local/osde2e-common\",\"/usr/local/osde2e-credentials\",\"/usr/local/osde2e-hypershift-credentials\"]}}"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "memory": "2Gi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "250Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "gcs-credentials",
+                "mountPath": "/secrets/gcs"
+              },
+              {
+                "name": "test-secret",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-common"
+              },
+              {
+                "name": "test-secret-2",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-credentials"
+              },
+              {
+                "name": "test-secret-3",
+                "readOnly": true,
+                "mountPath": "/usr/local/osde2e-hypershift-credentials"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "runAsUser": 1004390000,
+              "runAsNonRoot": true,
+              "allowPrivilegeEscalation": false
+            }
+          }
+        ],
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 30,
+        "dnsPolicy": "ClusterFirst",
+        "nodeSelector": {
+          "ci-workload": "tests"
+        },
+        "serviceAccountName": "default",
+        "serviceAccount": "default",
+        "nodeName": "ip-10-29-193-9.ec2.internal",
+        "securityContext": {
+          "seLinuxOptions": {
+            "level": "s0:c66,c50"
+          },
+          "fsGroup": 1004390000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "imagePullSecrets": [
+          {
+            "name": "default-dockercfg-xxxvd"
+          }
+        ],
+        "affinity": {
+          "nodeAffinity": {
+            "requiredDuringSchedulingIgnoredDuringExecution": {
+              "nodeSelectorTerms": [
+                {
+                  "matchExpressions": [
+                    {
+                      "key": "kubernetes.io/hostname",
+                      "operator": "NotIn",
+                      "values": [
+                        "ip-10-29-193-190.ec2.internal"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "schedulerName": "default-scheduler",
+        "tolerations": [
+          {
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/memory-pressure",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          },
+          {
+            "key": "node-role.kubernetes.io/ci-tests-worker",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ],
+        "priority": 0,
+        "runtimeClassName": "ci-scheduler-runtime-tests",
+        "enableServiceLinks": true,
+        "preemptionPolicy": "PreemptLowerPriority",
+        "overhead": {
+          "cpu": "300m",
+          "memory": "600Mi"
+        }
+      },
+      "status": {
+        "phase": "Running",
+        "conditions": [
+          {
+            "type": "PodReadyToStartContainers",
+            "status": "True",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:20Z"
+          },
+          {
+            "type": "Initialized",
+            "status": "True",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:27Z"
+          },
+          {
+            "type": "Ready",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:20:23Z",
+            "reason": "ContainersNotReady",
+            "message": "containers with unready status: [test]"
+          },
+          {
+            "type": "ContainersReady",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:20:23Z",
+            "reason": "ContainersNotReady",
+            "message": "containers with unready status: [test]"
+          },
+          {
+            "type": "PodScheduled",
+            "status": "True",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:18Z"
+          }
+        ],
+        "hostIP": "10.29.193.9",
+        "hostIPs": [
+          {
+            "ip": "10.29.193.9"
+          }
+        ],
+        "podIP": "10.130.55.42",
+        "podIPs": [
+          {
+            "ip": "10.130.55.42"
+          }
+        ],
+        "startTime": "2025-06-03T08:18:18Z",
+        "initContainerStatuses": [
+          {
+            "name": "ci-scheduling-dns-wait",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:18:19Z",
+                "finishedAt": "2025-06-03T08:18:20Z",
+                "containerID": "cri-o://3c9909b9b8384fda880f41a318484147f0c53b24719831c59c38b89bffdd3639"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "registry.access.redhat.com/ubi8:latest",
+            "imageID": "registry.access.redhat.com/ubi8@sha256:244e9858f9d8a2792a3dceb850b4fa8fdbd67babebfde42587bfa919d5d1ecef",
+            "containerID": "cri-o://3c9909b9b8384fda880f41a318484147f0c53b24719831c59c38b89bffdd3639",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "kube-api-access-v6b96",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          },
+          {
+            "name": "place-entrypoint",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:18:27Z",
+                "finishedAt": "2025-06-03T08:18:27Z",
+                "containerID": "cri-o://8285296f0b7eb98cfb185e23afa0397b40819d928eae3df71a09e28dd64fb674"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+            "imageID": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint@sha256:13c0c2e1942fa0bf306732422af474f7b68957f6328d9225bf39fd88095366df",
+            "containerID": "cri-o://8285296f0b7eb98cfb185e23afa0397b40819d928eae3df71a09e28dd64fb674",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "containerStatuses": [
+          {
+            "name": "sidecar",
+            "state": {
+              "running": {
+                "startedAt": "2025-06-03T08:18:41Z"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca",
+            "imageID": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar@sha256:23ff6c7e094562a4a65921f68192dc10b2ab063821a8e1a754da77fe346ea02b",
+            "containerID": "cri-o://d1c76efed42d0ae68c161aa0ee285853322b93f563b5dac3769a04ac69017038",
+            "started": true,
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "gcs-credentials",
+                "mountPath": "/secrets/gcs"
+              },
+              {
+                "name": "test-secret",
+                "mountPath": "/usr/local/osde2e-common",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "test-secret-2",
+                "mountPath": "/usr/local/osde2e-credentials",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "test-secret-3",
+                "mountPath": "/usr/local/osde2e-hypershift-credentials",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          },
+          {
+            "name": "test",
+            "state": {
+              "terminated": {
+                "exitCode": 1,
+                "reason": "Error",
+                "message": "\"Command\" rosa_command=\"rosa create oidc-config --output json --mode auto --yes --managed=false --prefix osde2e-yo5qr --installer-role-arn arn:aws:iam::XXXXXXXXXXXX:role/ManagedOpenShift-4.15-Installer-Role\"\nI0603 08:20:01.049666      13 oidcconfig.go:69] \"OIDC config created!\" prefix=\"osde2e-yo5qr\" ocm_environment=\"https://api.stage.openshift.com\"\nI0603 08:20:01.687177      13 vpc.go:87] \"Creating aws vpc\" cluster_name=\"osde2e-yo5qr\" aws_region=\"XXXXXXXXX\"\n2025/06/03 08:20:23 e2e.go:80: Failed to set up or retrieve cluster: could not launch cluster: create cluster failed: create vpc failed: failed to perform terraform apply: error running terraform apply: exit status 1\n\nError: creating EC2 EIP: AddressLimitExceeded: The maximum number of addresses has been reached.\n\tstatus code: 400, request id: 3e5ef0ff-d0a3-41ff-a2cd-e4d710753074\n\n  with module.vpc.aws_eip.nat[0],\n  on .terraform/modules/vpc/main.tf line 1041, in resource \"aws_eip\" \"nat\":\n1041: resource \"aws_eip\" \"nat\" {\n\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:222: CLUSTER_ID is not set, likely due to a setup failure. Skipping log collection...\n2025/06/03 08:20:23 e2e.go:425: Failed to generate helper object to perform cleanup operations, deleting cluster: true\n2025/06/03 08:20:23 e2e.go:451: Cluster ID is empty, unable to destroy cluster\n2025/06/03 08:20:23 e2e.go:276: OSDE2E failed: unable to generate helper object for cleanup: error generating restconfig: invalid configuration: no configuration has been provided, try setting KUBERNETES_MASTER environment variable\n{\"component\":\"entrypoint\",\"error\":\"wrapped process failed: exit status 1\",\"file\":\"sigs.k8s.io/prow/pkg/entrypoint/run.go:84\",\"func\":\"sigs.k8s.io/prow/pkg/entrypoint.Options.internalRun\",\"level\":\"error\",\"msg\":\"Error executing test process\",\"severity\":\"error\",\"time\":\"2025-06-03T08:20:23Z\"}\n",
+                "startedAt": "2025-06-03T08:18:41Z",
+                "finishedAt": "2025-06-03T08:20:23Z",
+                "containerID": "cri-o://d3af96fd9c1e335df36093e21732dda010383a30548e1b308d3f3589a0c8a42e"
+              }
+            },
+            "lastState": {},
+            "ready": false,
+            "restartCount": 0,
+            "image": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c",
+            "imageID": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:ca4e2ee9a8a51b88074c65d86df1481bd68bee7adcded7179791b164f1e5cb41",
+            "containerID": "cri-o://d3af96fd9c1e335df36093e21732dda010383a30548e1b308d3f3589a0c8a42e",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "logs",
+                "mountPath": "/logs"
+              },
+              {
+                "name": "tools",
+                "mountPath": "/tools"
+              },
+              {
+                "name": "test-secret",
+                "mountPath": "/usr/local/osde2e-common",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "test-secret-2",
+                "mountPath": "/usr/local/osde2e-credentials",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "test-secret-3",
+                "mountPath": "/usr/local/osde2e-hypershift-credentials",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "kube-api-access-v6b96",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "qosClass": "Burstable"
+      }
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "resourceVersion": "4322297862",
+        "creationTimestamp": "2025-06-03T08:06:27Z",
+        "labels": {
+          "ci-workload": "builds",
+          "ci-workload-namespace": "ci-op-5d4njmst",
+          "ci.openshift.io/metadata.branch": "main",
+          "ci.openshift.io/metadata.org": "openshift",
+          "ci.openshift.io/metadata.repo": "osde2e",
+          "ci.openshift.io/metadata.target": "hypershift-pr-check",
+          "ci.openshift.io/metadata.variant": "",
+          "created-by-ci": "true",
+          "openshift.io/build.name": "src-amd64"
+        },
+        "annotations": {
+          "k8s.ovn.org/pod-networks": "{\"default\":{\"ip_addresses\":[\"10.129.104.44/23\"],\"mac_address\":\"0a:58:0a:81:68:2c\",\"gateway_ips\":[\"10.129.104.1\"],\"routes\":[{\"dest\":\"10.128.0.0/14\",\"nextHop\":\"10.129.104.1\"},{\"dest\":\"172.30.0.0/16\",\"nextHop\":\"10.129.104.1\"},{\"dest\":\"169.254.169.5/32\",\"nextHop\":\"10.129.104.1\"},{\"dest\":\"100.64.0.0/16\",\"nextHop\":\"10.129.104.1\"}],\"ip_address\":\"10.129.104.44/23\",\"gateway_ip\":\"10.129.104.1\",\"role\":\"primary\"}}",
+          "k8s.v1.cni.cncf.io/network-status": "[{\n    \"name\": \"ovn-kubernetes\",\n    \"interface\": \"eth0\",\n    \"ips\": [\n        \"10.129.104.44\"\n    ],\n    \"mac\": \"0a:58:0a:81:68:2c\",\n    \"default\": true,\n    \"dns\": {}\n}]",
+          "openshift.io/build.name": "src-amd64",
+          "openshift.io/scc": "privileged"
+        },
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "kind": "Build",
+            "name": "src-amd64",
+            "uid": "e86d6839-4604-4c67-a522-2aa89ee533d8",
+            "controller": true
+          }
+        ],
+        "managedFields": [
+          {
+            "manager": "ip-10-29-193-247",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  "f:k8s.ovn.org/pod-networks": {}
+                }
+              }
+            },
+            "subresource": "status"
+          },
+          {
+            "manager": "openshift-controller-manager",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  ".": {},
+                  "f:openshift.io/build.name": {}
+                },
+                "f:labels": {
+                  ".": {},
+                  "f:openshift.io/build.name": {}
+                },
+                "f:ownerReferences": {
+                  ".": {},
+                  "k:{\"uid\":\"e86d6839-4604-4c67-a522-2aa89ee533d8\"}": {}
+                }
+              },
+              "f:spec": {
+                "f:activeDeadlineSeconds": {},
+                "f:containers": {
+                  "k:{\"name\":\"docker-build\"}": {
+                    ".": {},
+                    "f:args": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"BUILD\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_BLOBCACHE_DIR\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_LOGLEVEL\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_DIR_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_SIGNATURE_POLICY_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_STORAGE_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"HTTPS_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"HTTP_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"LANG\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"NO_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"PULL_DOCKERCFG_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_SOURCE_DOCKERCFG_PATH_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PUSH_DOCKERCFG_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"http_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"https_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"no_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:securityContext": {
+                      ".": {},
+                      "f:privileged": {},
+                      "f:runAsGroup": {},
+                      "f:runAsUser": {},
+                      "f:seccompProfile": {
+                        ".": {},
+                        "f:type": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/tmp/build\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/cache/blobs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/containers\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/containers/cache\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/kubelet/config.json\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/build-system\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/certs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/pki\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/containers\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/pull\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/push\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/source-image/0\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      }
+                    }
+                  }
+                },
+                "f:dnsPolicy": {},
+                "f:enableServiceLinks": {},
+                "f:initContainers": {
+                  ".": {},
+                  "k:{\"name\":\"extract-image-content\"}": {
+                    ".": {},
+                    "f:args": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"BUILD\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_BLOBCACHE_DIR\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_LOGLEVEL\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_DIR_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_SIGNATURE_POLICY_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_STORAGE_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"HTTPS_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"HTTP_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"LANG\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"NO_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"PULL_DOCKERCFG_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PULL_SOURCE_DOCKERCFG_PATH_0\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"PUSH_DOCKERCFG_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"http_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"https_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"no_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:securityContext": {
+                      ".": {},
+                      "f:privileged": {},
+                      "f:runAsGroup": {},
+                      "f:runAsUser": {},
+                      "f:seccompProfile": {
+                        ".": {},
+                        "f:type": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/tmp/build\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/cache/blobs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/containers\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/containers/cache\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/lib/kubelet/config.json\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/build-system\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/certs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/pki\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/containers\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/pull\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/push\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/secrets/openshift.io/source-image/0\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      }
+                    }
+                  },
+                  "k:{\"name\":\"manage-dockerfile\"}": {
+                    ".": {},
+                    "f:args": {},
+                    "f:env": {
+                      ".": {},
+                      "k:{\"name\":\"BUILD\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_BLOBCACHE_DIR\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_LOGLEVEL\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_REGISTRIES_DIR_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_SIGNATURE_POLICY_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"BUILD_STORAGE_CONF_PATH\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"HTTPS_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"HTTP_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"LANG\"}": {
+                        ".": {},
+                        "f:name": {},
+                        "f:value": {}
+                      },
+                      "k:{\"name\":\"NO_PROXY\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"http_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"https_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      },
+                      "k:{\"name\":\"no_proxy\"}": {
+                        ".": {},
+                        "f:name": {}
+                      }
+                    },
+                    "f:image": {},
+                    "f:imagePullPolicy": {},
+                    "f:name": {},
+                    "f:resources": {
+                      ".": {},
+                      "f:requests": {
+                        ".": {},
+                        "f:cpu": {},
+                        "f:memory": {}
+                      }
+                    },
+                    "f:securityContext": {
+                      ".": {},
+                      "f:capabilities": {
+                        ".": {},
+                        "f:add": {},
+                        "f:drop": {}
+                      },
+                      "f:privileged": {},
+                      "f:runAsGroup": {},
+                      "f:runAsNonRoot": {},
+                      "f:runAsUser": {},
+                      "f:seccompProfile": {
+                        ".": {},
+                        "f:type": {}
+                      }
+                    },
+                    "f:terminationMessagePath": {},
+                    "f:terminationMessagePolicy": {},
+                    "f:volumeMounts": {
+                      ".": {},
+                      "k:{\"mountPath\":\"/tmp/build\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/cache/blobs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/build-system\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {},
+                        "f:readOnly": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/certs\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      },
+                      "k:{\"mountPath\":\"/var/run/configs/openshift.io/pki\"}": {
+                        ".": {},
+                        "f:mountPath": {},
+                        "f:name": {}
+                      }
+                    }
+                  }
+                },
+                "f:nodeSelector": {},
+                "f:restartPolicy": {},
+                "f:schedulerName": {},
+                "f:securityContext": {},
+                "f:serviceAccount": {},
+                "f:serviceAccountName": {},
+                "f:terminationGracePeriodSeconds": {},
+                "f:volumes": {
+                  ".": {},
+                  "k:{\"name\":\"build-blob-cache\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"build-ca-bundles\"}": {
+                    ".": {},
+                    "f:configMap": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:items": {},
+                      "f:name": {}
+                    },
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"build-proxy-ca-bundles\"}": {
+                    ".": {},
+                    "f:configMap": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:items": {},
+                      "f:name": {}
+                    },
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"build-system-configs\"}": {
+                    ".": {},
+                    "f:configMap": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:name": {}
+                    },
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"buildcachedir\"}": {
+                    ".": {},
+                    "f:hostPath": {
+                      ".": {},
+                      "f:path": {},
+                      "f:type": {}
+                    },
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"builder-dockercfg-24s67-push\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"builder-dockercfg-24s67-source-image0\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  },
+                  "k:{\"name\":\"buildworkdir\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"container-storage-root\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"container-storage-run\"}": {
+                    ".": {},
+                    "f:emptyDir": {},
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"node-pullsecrets\"}": {
+                    ".": {},
+                    "f:hostPath": {
+                      ".": {},
+                      "f:path": {},
+                      "f:type": {}
+                    },
+                    "f:name": {}
+                  },
+                  "k:{\"name\":\"registry-pull-credentials-pull\"}": {
+                    ".": {},
+                    "f:name": {},
+                    "f:secret": {
+                      ".": {},
+                      "f:defaultMode": {},
+                      "f:secretName": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "manager": "multus-daemon",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:59Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  "f:k8s.v1.cni.cncf.io/network-status": {}
+                }
+              }
+            },
+            "subresource": "status"
+          },
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:16Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:status": {
+                "f:conditions": {
+                  "k:{\"type\":\"ContainersReady\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"Initialized\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"PodReadyToStartContainers\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:status": {},
+                    "f:type": {}
+                  },
+                  "k:{\"type\":\"Ready\"}": {
+                    ".": {},
+                    "f:lastProbeTime": {},
+                    "f:lastTransitionTime": {},
+                    "f:reason": {},
+                    "f:status": {},
+                    "f:type": {}
+                  }
+                },
+                "f:containerStatuses": {},
+                "f:hostIP": {},
+                "f:hostIPs": {},
+                "f:initContainerStatuses": {},
+                "f:phase": {},
+                "f:podIP": {},
+                "f:podIPs": {
+                  ".": {},
+                  "k:{\"ip\":\"10.129.104.44\"}": {
+                    ".": {},
+                    "f:ip": {}
+                  }
+                },
+                "f:startTime": {}
+              }
+            },
+            "subresource": "status"
+          }
+        ]
+      },
+      "spec": {
+        "volumes": [
+          {
+            "name": "buildcachedir",
+            "hostPath": {
+              "path": "/var/lib/containers/cache",
+              "type": ""
+            }
+          },
+          {
+            "name": "buildworkdir",
+            "emptyDir": {}
+          },
+          {
+            "name": "node-pullsecrets",
+            "hostPath": {
+              "path": "/var/lib/kubelet/config.json",
+              "type": "File"
+            }
+          },
+          {
+            "name": "builder-dockercfg-24s67-push",
+            "secret": {
+              "secretName": "builder-dockercfg-24s67",
+              "defaultMode": 384
+            }
+          },
+          {
+            "name": "registry-pull-credentials-pull",
+            "secret": {
+              "secretName": "registry-pull-credentials",
+              "defaultMode": 384
+            }
+          },
+          {
+            "name": "builder-dockercfg-24s67-source-image0",
+            "secret": {
+              "secretName": "builder-dockercfg-24s67",
+              "defaultMode": 384
+            }
+          },
+          {
+            "name": "container-storage-root",
+            "emptyDir": {}
+          },
+          {
+            "name": "container-storage-run",
+            "emptyDir": {}
+          },
+          {
+            "name": "build-system-configs",
+            "configMap": {
+              "name": "src-amd64-sys-config",
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "build-ca-bundles",
+            "configMap": {
+              "name": "src-amd64-ca",
+              "items": [
+                {
+                  "key": "service-ca.crt",
+                  "path": "certs.d/image-registry.openshift-image-registry.svc:5000/ca.crt"
+                }
+              ],
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "build-proxy-ca-bundles",
+            "configMap": {
+              "name": "src-amd64-global-ca",
+              "items": [
+                {
+                  "key": "ca-bundle.crt",
+                  "path": "tls-ca-bundle.pem"
+                }
+              ],
+              "defaultMode": 420
+            }
+          },
+          {
+            "name": "build-blob-cache",
+            "emptyDir": {}
+          },
+          {
+            "name": "kube-api-access-nf7ph",
+            "projected": {
+              "sources": [
+                {
+                  "serviceAccountToken": {
+                    "expirationSeconds": 3607,
+                    "path": "token"
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "kube-root-ca.crt",
+                    "items": [
+                      {
+                        "key": "ca.crt",
+                        "path": "ca.crt"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "downwardAPI": {
+                    "items": [
+                      {
+                        "path": "namespace",
+                        "fieldRef": {
+                          "apiVersion": "v1",
+                          "fieldPath": "metadata.namespace"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "configMap": {
+                    "name": "openshift-service-ca.crt",
+                    "items": [
+                      {
+                        "key": "service-ca.crt",
+                        "path": "service-ca.crt"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "defaultMode": 420
+            }
+          }
+        ],
+        "initContainers": [
+          {
+            "name": "ci-scheduling-dns-wait",
+            "image": "registry.access.redhat.com/ubi8",
+            "command": [
+              "/bin/sh",
+              "-c",
+              "declare -i T; until [[ \"$ret\" == \"0\" ]] || [[ \"$T\" -gt \"120\" ]]; do curl http://static.redhat.com/test/rhel-networkmanager.txt \u003e /dev/null; ret=$?; sleep 1; let \"T+=1\"; done"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "200Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "kube-api-access-nf7ph",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "imagePullPolicy": "Always"
+          },
+          {
+            "name": "extract-image-content",
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "args": [
+              "openshift-extract-image-content",
+              "--v=0"
+            ],
+            "env": [
+              {
+                "name": "BUILD",
+                "value": "{\"kind\":\"Build\",\"apiVersion\":\"build.openshift.io/v1\",\"metadata\":{\"name\":\"src-amd64\",\"namespace\":\"ci-op-5d4njmst\",\"uid\":\"e86d6839-4604-4c67-a522-2aa89ee533d8\",\"resourceVersion\":\"4322264287\",\"generation\":1,\"creationTimestamp\":\"2025-06-03T08:06:27Z\",\"labels\":{\"OPENSHIFT_CI\":\"true\",\"ci.openshift.io/jobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"ci.openshift.io/jobname\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"ci.openshift.io/jobtype\":\"presubmit\",\"ci.openshift.io/metadata.branch\":\"main\",\"ci.openshift.io/metadata.org\":\"openshift\",\"ci.openshift.io/metadata.repo\":\"osde2e\",\"ci.openshift.io/metadata.target\":\"hypershift-pr-check\",\"ci.openshift.io/metadata.variant\":\"\",\"created-by-ci\":\"true\",\"creates\":\"src\"},\"annotations\":{\"ci.openshift.io/job-spec\":\"{\\\"type\\\":\\\"presubmit\\\",\\\"job\\\":\\\"pull-ci-openshift-osde2e-main-hypershift-pr-check\\\",\\\"buildid\\\":\\\"1929811827588337664\\\",\\\"prowjobid\\\":\\\"e529cf14-230a-4224-9b0f-1b6998f35cae\\\",\\\"refs\\\":{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"title\\\":\\\"SDCICD-1561: re-request konflux pipelines\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]},\\\"decoration_config\\\":{\\\"timeout\\\":\\\"6h0m0s\\\",\\\"grace_period\\\":\\\"1h0m0s\\\",\\\"utility_images\\\":{\\\"clonerefs\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\\\",\\\"initupload\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\\\",\\\"entrypoint\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\\\",\\\"sidecar\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\\\"},\\\"resources\\\":{\\\"clonerefs\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"3Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"500Mi\\\"}},\\\"initupload\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"200Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"50Mi\\\"}},\\\"place_entrypoint\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"100Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"25Mi\\\"}},\\\"sidecar\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"2Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"250Mi\\\"}}},\\\"gcs_configuration\\\":{\\\"bucket\\\":\\\"test-platform-results\\\",\\\"path_strategy\\\":\\\"single\\\",\\\"default_org\\\":\\\"openshift\\\",\\\"default_repo\\\":\\\"origin\\\",\\\"mediaTypes\\\":{\\\"log\\\":\\\"text/plain\\\"},\\\"compress_file_types\\\":[\\\"txt\\\",\\\"log\\\",\\\"json\\\",\\\"tar\\\",\\\"html\\\",\\\"yaml\\\"]},\\\"gcs_credentials_secret\\\":\\\"gce-sa-credentials-gcs-publisher\\\",\\\"censor_secrets\\\":true}}\"},\"ownerReferences\":[{\"apiVersion\":\"image.openshift.io/v1\",\"kind\":\"ImageStream\",\"name\":\"pipeline\",\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}],\"managedFields\":[{\"manager\":\"ci-operator\",\"operation\":\"Update\",\"apiVersion\":\"build.openshift.io/v1\",\"time\":\"2025-06-03T08:06:27Z\",\"fieldsType\":\"FieldsV1\",\"fieldsV1\":{\"f:metadata\":{\"f:annotations\":{\".\":{},\"f:ci.openshift.io/job-spec\":{}},\"f:labels\":{\".\":{},\"f:OPENSHIFT_CI\":{},\"f:ci.openshift.io/jobid\":{},\"f:ci.openshift.io/jobname\":{},\"f:ci.openshift.io/jobtype\":{},\"f:ci.openshift.io/metadata.branch\":{},\"f:ci.openshift.io/metadata.org\":{},\"f:ci.openshift.io/metadata.repo\":{},\"f:ci.openshift.io/metadata.target\":{},\"f:ci.openshift.io/metadata.variant\":{},\"f:created-by-ci\":{},\"f:creates\":{}},\"f:ownerReferences\":{\".\":{},\"k:{\\\"uid\\\":\\\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\\\"}\":{}}},\"f:spec\":{\"f:nodeSelector\":{\"f:kubernetes.io/arch\":{}},\"f:output\":{\"f:imageLabels\":{},\"f:to\":{}},\"f:resources\":{\"f:requests\":{\".\":{},\"f:cpu\":{},\"f:memory\":{}}},\"f:source\":{\"f:dockerfile\":{},\"f:images\":{},\"f:type\":{}},\"f:strategy\":{\"f:dockerStrategy\":{\".\":{},\"f:env\":{},\"f:forcePull\":{},\"f:from\":{},\"f:imageOptimizationPolicy\":{},\"f:noCache\":{},\"f:pullSecret\":{}},\"f:type\":{}}}}}]},\"spec\":{\"source\":{\"type\":\"Dockerfile\",\"dockerfile\":\"\\nFROM pipeline:root\\nADD ./clonerefs /clonerefs\\nRUN umask 0002 \\u0026\\u0026 /clonerefs \\u0026\\u0026 find /go/src -type d -not -perm -0775 | xargs --max-procs 10 --max-args 100 --no-run-if-empty chmod g+xw\\nWORKDIR /go/src/github.com/openshift/osde2e/\\nENV GOPATH=/go\\n\",\"images\":[{\"from\":{\"kind\":\"DockerImage\",\"name\":\"registry.build05.ci.openshift.org/ci/managed-clonerefs@sha256:2332c6f8730346155bcd2903a79e3af25c853b36f82b8157e0988f67baee7801\"},\"paths\":[{\"sourcePath\":\"/clonerefs\",\"destinationDir\":\".\"}],\"pullSecret\":{\"name\":\"builder-dockercfg-24s67\"}}]},\"strategy\":{\"type\":\"Docker\",\"dockerStrategy\":{\"from\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},\"pullSecret\":{\"name\":\"registry-pull-credentials\"},\"noCache\":true,\"env\":[{\"name\":\"BUILD_LOGLEVEL\",\"value\":\"0\"},{\"name\":\"CLONEREFS_OPTIONS\",\"value\":\"{\\\"src_root\\\":\\\"/go\\\",\\\"log\\\":\\\"/dev/null\\\",\\\"git_user_name\\\":\\\"ci-robot\\\",\\\"git_user_email\\\":\\\"ci-robot@openshift.io\\\",\\\"refs\\\":[{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]}],\\\"fail\\\":true}\"}],\"forcePull\":true,\"imageOptimizationPolicy\":\"SkipLayers\"}},\"output\":{\"to\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\"},\"pushSecret\":{\"name\":\"builder-dockercfg-24s67\"},\"imageLabels\":[{\"name\":\"io.openshift.build.commit.author\"},{\"name\":\"io.openshift.build.commit.date\"},{\"name\":\"io.openshift.build.commit.id\"},{\"name\":\"io.openshift.build.commit.message\"},{\"name\":\"io.openshift.build.commit.ref\"},{\"name\":\"io.openshift.build.name\"},{\"name\":\"io.openshift.build.namespace\"},{\"name\":\"io.openshift.build.source-context-dir\"},{\"name\":\"io.openshift.build.source-location\"},{\"name\":\"io.openshift.ci.from.root\",\"value\":\"sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},{\"name\":\"vcs-ref\"},{\"name\":\"vcs-type\"},{\"name\":\"vcs-url\"}]},\"resources\":{\"requests\":{\"cpu\":\"100m\",\"memory\":\"200Mi\"}},\"postCommit\":{},\"nodeSelector\":{\"kubernetes.io/arch\":\"amd64\"}},\"status\":{\"phase\":\"New\",\"outputDockerImageReference\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\",\"output\":{},\"conditions\":[{\"type\":\"New\",\"status\":\"True\",\"lastUpdateTime\":\"2025-06-03T08:06:27Z\",\"lastTransitionTime\":\"2025-06-03T08:06:27Z\"}]}}\n"
+              },
+              {
+                "name": "LANG",
+                "value": "C.utf8"
+              },
+              {
+                "name": "BUILD_LOGLEVEL",
+                "value": "0"
+              },
+              {
+                "name": "PUSH_DOCKERCFG_PATH",
+                "value": "/var/run/secrets/openshift.io/push"
+              },
+              {
+                "name": "PULL_DOCKERCFG_PATH",
+                "value": "/var/run/secrets/openshift.io/pull"
+              },
+              {
+                "name": "PULL_SOURCE_DOCKERCFG_PATH_0",
+                "value": "/var/run/secrets/openshift.io/source-image/0"
+              },
+              {
+                "name": "BUILD_REGISTRIES_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.conf"
+              },
+              {
+                "name": "BUILD_REGISTRIES_DIR_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.d"
+              },
+              {
+                "name": "BUILD_SIGNATURE_POLICY_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/policy.json"
+              },
+              {
+                "name": "BUILD_STORAGE_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/storage.conf"
+              },
+              {
+                "name": "BUILD_BLOBCACHE_DIR",
+                "value": "/var/cache/blobs"
+              },
+              {
+                "name": "HTTP_PROXY"
+              },
+              {
+                "name": "http_proxy"
+              },
+              {
+                "name": "HTTPS_PROXY"
+              },
+              {
+                "name": "https_proxy"
+              },
+              {
+                "name": "NO_PROXY"
+              },
+              {
+                "name": "no_proxy"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "200Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "node-pullsecrets",
+                "mountPath": "/var/lib/kubelet/config.json"
+              },
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "buildcachedir",
+                "mountPath": "/var/lib/containers/cache"
+              },
+              {
+                "name": "builder-dockercfg-24s67-push",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/push"
+              },
+              {
+                "name": "registry-pull-credentials-pull",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/pull"
+              },
+              {
+                "name": "builder-dockercfg-24s67-source-image0",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/source-image/0"
+              },
+              {
+                "name": "container-storage-root",
+                "mountPath": "/var/lib/containers"
+              },
+              {
+                "name": "container-storage-run",
+                "mountPath": "/var/run/containers"
+              },
+              {
+                "name": "build-system-configs",
+                "readOnly": true,
+                "mountPath": "/var/run/configs/openshift.io/build-system"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "privileged": true,
+              "runAsUser": 0,
+              "runAsGroup": 0,
+              "seccompProfile": {
+                "type": "Unconfined"
+              }
+            }
+          },
+          {
+            "name": "manage-dockerfile",
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "args": [
+              "openshift-manage-dockerfile",
+              "--v=0"
+            ],
+            "env": [
+              {
+                "name": "BUILD",
+                "value": "{\"kind\":\"Build\",\"apiVersion\":\"build.openshift.io/v1\",\"metadata\":{\"name\":\"src-amd64\",\"namespace\":\"ci-op-5d4njmst\",\"uid\":\"e86d6839-4604-4c67-a522-2aa89ee533d8\",\"resourceVersion\":\"4322264287\",\"generation\":1,\"creationTimestamp\":\"2025-06-03T08:06:27Z\",\"labels\":{\"OPENSHIFT_CI\":\"true\",\"ci.openshift.io/jobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"ci.openshift.io/jobname\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"ci.openshift.io/jobtype\":\"presubmit\",\"ci.openshift.io/metadata.branch\":\"main\",\"ci.openshift.io/metadata.org\":\"openshift\",\"ci.openshift.io/metadata.repo\":\"osde2e\",\"ci.openshift.io/metadata.target\":\"hypershift-pr-check\",\"ci.openshift.io/metadata.variant\":\"\",\"created-by-ci\":\"true\",\"creates\":\"src\"},\"annotations\":{\"ci.openshift.io/job-spec\":\"{\\\"type\\\":\\\"presubmit\\\",\\\"job\\\":\\\"pull-ci-openshift-osde2e-main-hypershift-pr-check\\\",\\\"buildid\\\":\\\"1929811827588337664\\\",\\\"prowjobid\\\":\\\"e529cf14-230a-4224-9b0f-1b6998f35cae\\\",\\\"refs\\\":{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"title\\\":\\\"SDCICD-1561: re-request konflux pipelines\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]},\\\"decoration_config\\\":{\\\"timeout\\\":\\\"6h0m0s\\\",\\\"grace_period\\\":\\\"1h0m0s\\\",\\\"utility_images\\\":{\\\"clonerefs\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\\\",\\\"initupload\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\\\",\\\"entrypoint\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\\\",\\\"sidecar\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\\\"},\\\"resources\\\":{\\\"clonerefs\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"3Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"500Mi\\\"}},\\\"initupload\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"200Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"50Mi\\\"}},\\\"place_entrypoint\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"100Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"25Mi\\\"}},\\\"sidecar\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"2Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"250Mi\\\"}}},\\\"gcs_configuration\\\":{\\\"bucket\\\":\\\"test-platform-results\\\",\\\"path_strategy\\\":\\\"single\\\",\\\"default_org\\\":\\\"openshift\\\",\\\"default_repo\\\":\\\"origin\\\",\\\"mediaTypes\\\":{\\\"log\\\":\\\"text/plain\\\"},\\\"compress_file_types\\\":[\\\"txt\\\",\\\"log\\\",\\\"json\\\",\\\"tar\\\",\\\"html\\\",\\\"yaml\\\"]},\\\"gcs_credentials_secret\\\":\\\"gce-sa-credentials-gcs-publisher\\\",\\\"censor_secrets\\\":true}}\"},\"ownerReferences\":[{\"apiVersion\":\"image.openshift.io/v1\",\"kind\":\"ImageStream\",\"name\":\"pipeline\",\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}],\"managedFields\":[{\"manager\":\"ci-operator\",\"operation\":\"Update\",\"apiVersion\":\"build.openshift.io/v1\",\"time\":\"2025-06-03T08:06:27Z\",\"fieldsType\":\"FieldsV1\",\"fieldsV1\":{\"f:metadata\":{\"f:annotations\":{\".\":{},\"f:ci.openshift.io/job-spec\":{}},\"f:labels\":{\".\":{},\"f:OPENSHIFT_CI\":{},\"f:ci.openshift.io/jobid\":{},\"f:ci.openshift.io/jobname\":{},\"f:ci.openshift.io/jobtype\":{},\"f:ci.openshift.io/metadata.branch\":{},\"f:ci.openshift.io/metadata.org\":{},\"f:ci.openshift.io/metadata.repo\":{},\"f:ci.openshift.io/metadata.target\":{},\"f:ci.openshift.io/metadata.variant\":{},\"f:created-by-ci\":{},\"f:creates\":{}},\"f:ownerReferences\":{\".\":{},\"k:{\\\"uid\\\":\\\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\\\"}\":{}}},\"f:spec\":{\"f:nodeSelector\":{\"f:kubernetes.io/arch\":{}},\"f:output\":{\"f:imageLabels\":{},\"f:to\":{}},\"f:resources\":{\"f:requests\":{\".\":{},\"f:cpu\":{},\"f:memory\":{}}},\"f:source\":{\"f:dockerfile\":{},\"f:images\":{},\"f:type\":{}},\"f:strategy\":{\"f:dockerStrategy\":{\".\":{},\"f:env\":{},\"f:forcePull\":{},\"f:from\":{},\"f:imageOptimizationPolicy\":{},\"f:noCache\":{},\"f:pullSecret\":{}},\"f:type\":{}}}}}]},\"spec\":{\"source\":{\"type\":\"Dockerfile\",\"dockerfile\":\"\\nFROM pipeline:root\\nADD ./clonerefs /clonerefs\\nRUN umask 0002 \\u0026\\u0026 /clonerefs \\u0026\\u0026 find /go/src -type d -not -perm -0775 | xargs --max-procs 10 --max-args 100 --no-run-if-empty chmod g+xw\\nWORKDIR /go/src/github.com/openshift/osde2e/\\nENV GOPATH=/go\\n\",\"images\":[{\"from\":{\"kind\":\"DockerImage\",\"name\":\"registry.build05.ci.openshift.org/ci/managed-clonerefs@sha256:2332c6f8730346155bcd2903a79e3af25c853b36f82b8157e0988f67baee7801\"},\"paths\":[{\"sourcePath\":\"/clonerefs\",\"destinationDir\":\".\"}],\"pullSecret\":{\"name\":\"builder-dockercfg-24s67\"}}]},\"strategy\":{\"type\":\"Docker\",\"dockerStrategy\":{\"from\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},\"pullSecret\":{\"name\":\"registry-pull-credentials\"},\"noCache\":true,\"env\":[{\"name\":\"BUILD_LOGLEVEL\",\"value\":\"0\"},{\"name\":\"CLONEREFS_OPTIONS\",\"value\":\"{\\\"src_root\\\":\\\"/go\\\",\\\"log\\\":\\\"/dev/null\\\",\\\"git_user_name\\\":\\\"ci-robot\\\",\\\"git_user_email\\\":\\\"ci-robot@openshift.io\\\",\\\"refs\\\":[{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]}],\\\"fail\\\":true}\"}],\"forcePull\":true,\"imageOptimizationPolicy\":\"SkipLayers\"}},\"output\":{\"to\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\"},\"pushSecret\":{\"name\":\"builder-dockercfg-24s67\"},\"imageLabels\":[{\"name\":\"io.openshift.build.commit.author\"},{\"name\":\"io.openshift.build.commit.date\"},{\"name\":\"io.openshift.build.commit.id\"},{\"name\":\"io.openshift.build.commit.message\"},{\"name\":\"io.openshift.build.commit.ref\"},{\"name\":\"io.openshift.build.name\"},{\"name\":\"io.openshift.build.namespace\"},{\"name\":\"io.openshift.build.source-context-dir\"},{\"name\":\"io.openshift.build.source-location\"},{\"name\":\"io.openshift.ci.from.root\",\"value\":\"sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},{\"name\":\"vcs-ref\"},{\"name\":\"vcs-type\"},{\"name\":\"vcs-url\"}]},\"resources\":{\"requests\":{\"cpu\":\"100m\",\"memory\":\"200Mi\"}},\"postCommit\":{},\"nodeSelector\":{\"kubernetes.io/arch\":\"amd64\"}},\"status\":{\"phase\":\"New\",\"outputDockerImageReference\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\",\"output\":{},\"conditions\":[{\"type\":\"New\",\"status\":\"True\",\"lastUpdateTime\":\"2025-06-03T08:06:27Z\",\"lastTransitionTime\":\"2025-06-03T08:06:27Z\"}]}}\n"
+              },
+              {
+                "name": "LANG",
+                "value": "C.utf8"
+              },
+              {
+                "name": "BUILD_LOGLEVEL",
+                "value": "0"
+              },
+              {
+                "name": "BUILD_REGISTRIES_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.conf"
+              },
+              {
+                "name": "BUILD_REGISTRIES_DIR_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.d"
+              },
+              {
+                "name": "BUILD_SIGNATURE_POLICY_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/policy.json"
+              },
+              {
+                "name": "BUILD_STORAGE_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/storage.conf"
+              },
+              {
+                "name": "BUILD_BLOBCACHE_DIR",
+                "value": "/var/cache/blobs"
+              },
+              {
+                "name": "HTTP_PROXY"
+              },
+              {
+                "name": "http_proxy"
+              },
+              {
+                "name": "HTTPS_PROXY"
+              },
+              {
+                "name": "https_proxy"
+              },
+              {
+                "name": "NO_PROXY"
+              },
+              {
+                "name": "no_proxy"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "200Mi"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "build-system-configs",
+                "readOnly": true,
+                "mountPath": "/var/run/configs/openshift.io/build-system"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "capabilities": {
+                "add": [
+                  "CHOWN",
+                  "DAC_OVERRIDE"
+                ],
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "privileged": false,
+              "runAsUser": 0,
+              "runAsGroup": 0,
+              "runAsNonRoot": false,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            }
+          }
+        ],
+        "containers": [
+          {
+            "name": "docker-build",
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "args": [
+              "openshift-docker-build",
+              "--v=0"
+            ],
+            "env": [
+              {
+                "name": "BUILD",
+                "value": "{\"kind\":\"Build\",\"apiVersion\":\"build.openshift.io/v1\",\"metadata\":{\"name\":\"src-amd64\",\"namespace\":\"ci-op-5d4njmst\",\"uid\":\"e86d6839-4604-4c67-a522-2aa89ee533d8\",\"resourceVersion\":\"4322264287\",\"generation\":1,\"creationTimestamp\":\"2025-06-03T08:06:27Z\",\"labels\":{\"OPENSHIFT_CI\":\"true\",\"ci.openshift.io/jobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"ci.openshift.io/jobname\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"ci.openshift.io/jobtype\":\"presubmit\",\"ci.openshift.io/metadata.branch\":\"main\",\"ci.openshift.io/metadata.org\":\"openshift\",\"ci.openshift.io/metadata.repo\":\"osde2e\",\"ci.openshift.io/metadata.target\":\"hypershift-pr-check\",\"ci.openshift.io/metadata.variant\":\"\",\"created-by-ci\":\"true\",\"creates\":\"src\"},\"annotations\":{\"ci.openshift.io/job-spec\":\"{\\\"type\\\":\\\"presubmit\\\",\\\"job\\\":\\\"pull-ci-openshift-osde2e-main-hypershift-pr-check\\\",\\\"buildid\\\":\\\"1929811827588337664\\\",\\\"prowjobid\\\":\\\"e529cf14-230a-4224-9b0f-1b6998f35cae\\\",\\\"refs\\\":{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"title\\\":\\\"SDCICD-1561: re-request konflux pipelines\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]},\\\"decoration_config\\\":{\\\"timeout\\\":\\\"6h0m0s\\\",\\\"grace_period\\\":\\\"1h0m0s\\\",\\\"utility_images\\\":{\\\"clonerefs\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\\\",\\\"initupload\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\\\",\\\"entrypoint\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\\\",\\\"sidecar\\\":\\\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\\\"},\\\"resources\\\":{\\\"clonerefs\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"3Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"500Mi\\\"}},\\\"initupload\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"200Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"50Mi\\\"}},\\\"place_entrypoint\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"100Mi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"25Mi\\\"}},\\\"sidecar\\\":{\\\"limits\\\":{\\\"memory\\\":\\\"2Gi\\\"},\\\"requests\\\":{\\\"cpu\\\":\\\"100m\\\",\\\"memory\\\":\\\"250Mi\\\"}}},\\\"gcs_configuration\\\":{\\\"bucket\\\":\\\"test-platform-results\\\",\\\"path_strategy\\\":\\\"single\\\",\\\"default_org\\\":\\\"openshift\\\",\\\"default_repo\\\":\\\"origin\\\",\\\"mediaTypes\\\":{\\\"log\\\":\\\"text/plain\\\"},\\\"compress_file_types\\\":[\\\"txt\\\",\\\"log\\\",\\\"json\\\",\\\"tar\\\",\\\"html\\\",\\\"yaml\\\"]},\\\"gcs_credentials_secret\\\":\\\"gce-sa-credentials-gcs-publisher\\\",\\\"censor_secrets\\\":true}}\"},\"ownerReferences\":[{\"apiVersion\":\"image.openshift.io/v1\",\"kind\":\"ImageStream\",\"name\":\"pipeline\",\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}],\"managedFields\":[{\"manager\":\"ci-operator\",\"operation\":\"Update\",\"apiVersion\":\"build.openshift.io/v1\",\"time\":\"2025-06-03T08:06:27Z\",\"fieldsType\":\"FieldsV1\",\"fieldsV1\":{\"f:metadata\":{\"f:annotations\":{\".\":{},\"f:ci.openshift.io/job-spec\":{}},\"f:labels\":{\".\":{},\"f:OPENSHIFT_CI\":{},\"f:ci.openshift.io/jobid\":{},\"f:ci.openshift.io/jobname\":{},\"f:ci.openshift.io/jobtype\":{},\"f:ci.openshift.io/metadata.branch\":{},\"f:ci.openshift.io/metadata.org\":{},\"f:ci.openshift.io/metadata.repo\":{},\"f:ci.openshift.io/metadata.target\":{},\"f:ci.openshift.io/metadata.variant\":{},\"f:created-by-ci\":{},\"f:creates\":{}},\"f:ownerReferences\":{\".\":{},\"k:{\\\"uid\\\":\\\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\\\"}\":{}}},\"f:spec\":{\"f:nodeSelector\":{\"f:kubernetes.io/arch\":{}},\"f:output\":{\"f:imageLabels\":{},\"f:to\":{}},\"f:resources\":{\"f:requests\":{\".\":{},\"f:cpu\":{},\"f:memory\":{}}},\"f:source\":{\"f:dockerfile\":{},\"f:images\":{},\"f:type\":{}},\"f:strategy\":{\"f:dockerStrategy\":{\".\":{},\"f:env\":{},\"f:forcePull\":{},\"f:from\":{},\"f:imageOptimizationPolicy\":{},\"f:noCache\":{},\"f:pullSecret\":{}},\"f:type\":{}}}}}]},\"spec\":{\"source\":{\"type\":\"Dockerfile\",\"dockerfile\":\"\\nFROM pipeline:root\\nADD ./clonerefs /clonerefs\\nRUN umask 0002 \\u0026\\u0026 /clonerefs \\u0026\\u0026 find /go/src -type d -not -perm -0775 | xargs --max-procs 10 --max-args 100 --no-run-if-empty chmod g+xw\\nWORKDIR /go/src/github.com/openshift/osde2e/\\nENV GOPATH=/go\\n\",\"images\":[{\"from\":{\"kind\":\"DockerImage\",\"name\":\"registry.build05.ci.openshift.org/ci/managed-clonerefs@sha256:2332c6f8730346155bcd2903a79e3af25c853b36f82b8157e0988f67baee7801\"},\"paths\":[{\"sourcePath\":\"/clonerefs\",\"destinationDir\":\".\"}],\"pullSecret\":{\"name\":\"builder-dockercfg-24s67\"}}]},\"strategy\":{\"type\":\"Docker\",\"dockerStrategy\":{\"from\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},\"pullSecret\":{\"name\":\"registry-pull-credentials\"},\"noCache\":true,\"env\":[{\"name\":\"BUILD_LOGLEVEL\",\"value\":\"0\"},{\"name\":\"CLONEREFS_OPTIONS\",\"value\":\"{\\\"src_root\\\":\\\"/go\\\",\\\"log\\\":\\\"/dev/null\\\",\\\"git_user_name\\\":\\\"ci-robot\\\",\\\"git_user_email\\\":\\\"ci-robot@openshift.io\\\",\\\"refs\\\":[{\\\"org\\\":\\\"openshift\\\",\\\"repo\\\":\\\"osde2e\\\",\\\"repo_link\\\":\\\"https://github.com/openshift/osde2e\\\",\\\"base_ref\\\":\\\"main\\\",\\\"base_sha\\\":\\\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"base_link\\\":\\\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\\\",\\\"pulls\\\":[{\\\"number\\\":2957,\\\"author\\\":\\\"jbpratt\\\",\\\"sha\\\":\\\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"head_ref\\\":\\\"SDCICD-1561\\\",\\\"link\\\":\\\"https://github.com/openshift/osde2e/pull/2957\\\",\\\"commit_link\\\":\\\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\\\",\\\"author_link\\\":\\\"https://github.com/jbpratt\\\"}]}],\\\"fail\\\":true}\"}],\"forcePull\":true,\"imageOptimizationPolicy\":\"SkipLayers\"}},\"output\":{\"to\":{\"kind\":\"DockerImage\",\"name\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\"},\"pushSecret\":{\"name\":\"builder-dockercfg-24s67\"},\"imageLabels\":[{\"name\":\"io.openshift.build.commit.author\"},{\"name\":\"io.openshift.build.commit.date\"},{\"name\":\"io.openshift.build.commit.id\"},{\"name\":\"io.openshift.build.commit.message\"},{\"name\":\"io.openshift.build.commit.ref\"},{\"name\":\"io.openshift.build.name\"},{\"name\":\"io.openshift.build.namespace\"},{\"name\":\"io.openshift.build.source-context-dir\"},{\"name\":\"io.openshift.build.source-location\"},{\"name\":\"io.openshift.ci.from.root\",\"value\":\"sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38\"},{\"name\":\"vcs-ref\"},{\"name\":\"vcs-type\"},{\"name\":\"vcs-url\"}]},\"resources\":{\"requests\":{\"cpu\":\"100m\",\"memory\":\"200Mi\"}},\"postCommit\":{},\"nodeSelector\":{\"kubernetes.io/arch\":\"amd64\"}},\"status\":{\"phase\":\"New\",\"outputDockerImageReference\":\"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64\",\"output\":{},\"conditions\":[{\"type\":\"New\",\"status\":\"True\",\"lastUpdateTime\":\"2025-06-03T08:06:27Z\",\"lastTransitionTime\":\"2025-06-03T08:06:27Z\"}]}}\n"
+              },
+              {
+                "name": "LANG",
+                "value": "C.utf8"
+              },
+              {
+                "name": "BUILD_LOGLEVEL",
+                "value": "0"
+              },
+              {
+                "name": "PUSH_DOCKERCFG_PATH",
+                "value": "/var/run/secrets/openshift.io/push"
+              },
+              {
+                "name": "PULL_DOCKERCFG_PATH",
+                "value": "/var/run/secrets/openshift.io/pull"
+              },
+              {
+                "name": "PULL_SOURCE_DOCKERCFG_PATH_0",
+                "value": "/var/run/secrets/openshift.io/source-image/0"
+              },
+              {
+                "name": "BUILD_REGISTRIES_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.conf"
+              },
+              {
+                "name": "BUILD_REGISTRIES_DIR_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/registries.d"
+              },
+              {
+                "name": "BUILD_SIGNATURE_POLICY_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/policy.json"
+              },
+              {
+                "name": "BUILD_STORAGE_CONF_PATH",
+                "value": "/var/run/configs/openshift.io/build-system/storage.conf"
+              },
+              {
+                "name": "BUILD_BLOBCACHE_DIR",
+                "value": "/var/cache/blobs"
+              },
+              {
+                "name": "HTTP_PROXY"
+              },
+              {
+                "name": "http_proxy"
+              },
+              {
+                "name": "HTTPS_PROXY"
+              },
+              {
+                "name": "https_proxy"
+              },
+              {
+                "name": "NO_PROXY"
+              },
+              {
+                "name": "no_proxy"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "383599999"
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "node-pullsecrets",
+                "mountPath": "/var/lib/kubelet/config.json"
+              },
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "buildcachedir",
+                "mountPath": "/var/lib/containers/cache"
+              },
+              {
+                "name": "builder-dockercfg-24s67-push",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/push"
+              },
+              {
+                "name": "registry-pull-credentials-pull",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/pull"
+              },
+              {
+                "name": "builder-dockercfg-24s67-source-image0",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/openshift.io/source-image/0"
+              },
+              {
+                "name": "build-system-configs",
+                "readOnly": true,
+                "mountPath": "/var/run/configs/openshift.io/build-system"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "container-storage-root",
+                "mountPath": "/var/lib/containers"
+              },
+              {
+                "name": "container-storage-run",
+                "mountPath": "/var/run/containers"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "readOnly": true,
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+              }
+            ],
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "FallbackToLogsOnError",
+            "imagePullPolicy": "IfNotPresent",
+            "securityContext": {
+              "privileged": true,
+              "runAsUser": 0,
+              "runAsGroup": 0,
+              "seccompProfile": {
+                "type": "Unconfined"
+              }
+            }
+          }
+        ],
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 30,
+        "activeDeadlineSeconds": 604800,
+        "dnsPolicy": "ClusterFirst",
+        "nodeSelector": {
+          "ci-workload": "builds",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/os": "linux"
+        },
+        "serviceAccountName": "builder",
+        "serviceAccount": "builder",
+        "nodeName": "ip-10-29-193-247.ec2.internal",
+        "securityContext": {},
+        "imagePullSecrets": [
+          {
+            "name": "builder-dockercfg-24s67"
+          }
+        ],
+        "affinity": {
+          "nodeAffinity": {
+            "requiredDuringSchedulingIgnoredDuringExecution": {
+              "nodeSelectorTerms": [
+                {
+                  "matchExpressions": [
+                    {
+                      "key": "kubernetes.io/hostname",
+                      "operator": "NotIn",
+                      "values": [
+                        "ip-10-29-193-234.ec2.internal"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "preferredDuringSchedulingIgnoredDuringExecution": [
+              {
+                "weight": 100,
+                "preference": {
+                  "matchExpressions": [
+                    {
+                      "key": "spotinst.io/node-lifecycle",
+                      "operator": "In",
+                      "values": [
+                        "spot"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "schedulerName": "default-scheduler",
+        "tolerations": [
+          {
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "effect": "NoExecute",
+            "tolerationSeconds": 300
+          },
+          {
+            "key": "node.kubernetes.io/memory-pressure",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          },
+          {
+            "key": "node-role.kubernetes.io/ci-builds-worker",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ],
+        "priority": 0,
+        "runtimeClassName": "ci-scheduler-runtime-builds",
+        "enableServiceLinks": true,
+        "preemptionPolicy": "PreemptLowerPriority",
+        "overhead": {
+          "cpu": "1",
+          "memory": "500Mi"
+        }
+      },
+      "status": {
+        "phase": "Succeeded",
+        "conditions": [
+          {
+            "type": "PodReadyToStartContainers",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:16Z"
+          },
+          {
+            "type": "Initialized",
+            "status": "True",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:08:19Z",
+            "reason": "PodCompleted"
+          },
+          {
+            "type": "Ready",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:15Z",
+            "reason": "PodCompleted"
+          },
+          {
+            "type": "ContainersReady",
+            "status": "False",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:18:15Z",
+            "reason": "PodCompleted"
+          },
+          {
+            "type": "PodScheduled",
+            "status": "True",
+            "lastProbeTime": null,
+            "lastTransitionTime": "2025-06-03T08:06:27Z"
+          }
+        ],
+        "hostIP": "10.29.193.247",
+        "hostIPs": [
+          {
+            "ip": "10.29.193.247"
+          }
+        ],
+        "podIP": "10.129.104.44",
+        "podIPs": [
+          {
+            "ip": "10.129.104.44"
+          }
+        ],
+        "startTime": "2025-06-03T08:06:27Z",
+        "initContainerStatuses": [
+          {
+            "name": "ci-scheduling-dns-wait",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:07:00Z",
+                "finishedAt": "2025-06-03T08:07:02Z",
+                "containerID": "cri-o://ee306ea616b5bf17a21591d1a22c2b437a190ac1622c5fec3fe8511496f8d452"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "registry.access.redhat.com/ubi8:latest",
+            "imageID": "registry.access.redhat.com/ubi8@sha256:244e9858f9d8a2792a3dceb850b4fa8fdbd67babebfde42587bfa919d5d1ecef",
+            "containerID": "cri-o://ee306ea616b5bf17a21591d1a22c2b437a190ac1622c5fec3fe8511496f8d452",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "kube-api-access-nf7ph",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          },
+          {
+            "name": "extract-image-content",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:07:03Z",
+                "finishedAt": "2025-06-03T08:08:17Z",
+                "containerID": "cri-o://bb8de703ebe25ddf50b01d68743d9a299a012e6a35822008d395b17f049017e6"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "imageID": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "containerID": "cri-o://bb8de703ebe25ddf50b01d68743d9a299a012e6a35822008d395b17f049017e6",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "node-pullsecrets",
+                "mountPath": "/var/lib/kubelet/config.json"
+              },
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "buildcachedir",
+                "mountPath": "/var/lib/containers/cache"
+              },
+              {
+                "name": "builder-dockercfg-24s67-push",
+                "mountPath": "/var/run/secrets/openshift.io/push",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "registry-pull-credentials-pull",
+                "mountPath": "/var/run/secrets/openshift.io/pull",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "builder-dockercfg-24s67-source-image0",
+                "mountPath": "/var/run/secrets/openshift.io/source-image/0",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "container-storage-root",
+                "mountPath": "/var/lib/containers"
+              },
+              {
+                "name": "container-storage-run",
+                "mountPath": "/var/run/containers"
+              },
+              {
+                "name": "build-system-configs",
+                "mountPath": "/var/run/configs/openshift.io/build-system",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          },
+          {
+            "name": "manage-dockerfile",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:08:18Z",
+                "finishedAt": "2025-06-03T08:08:18Z",
+                "containerID": "cri-o://8b170ca3e81b77ccdcf162f5870a95043f15ac4e60ed001bfc56c013075d9a65"
+              }
+            },
+            "lastState": {},
+            "ready": true,
+            "restartCount": 0,
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "imageID": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "containerID": "cri-o://8b170ca3e81b77ccdcf162f5870a95043f15ac4e60ed001bfc56c013075d9a65",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "build-system-configs",
+                "mountPath": "/var/run/configs/openshift.io/build-system",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "containerStatuses": [
+          {
+            "name": "docker-build",
+            "state": {
+              "terminated": {
+                "exitCode": 0,
+                "reason": "Completed",
+                "startedAt": "2025-06-03T08:08:19Z",
+                "finishedAt": "2025-06-03T08:18:15Z",
+                "containerID": "cri-o://00e86b2d46e9556905b9cc6701d79a8863d7f9e1f1695af2e977b08f45a62636"
+              }
+            },
+            "lastState": {},
+            "ready": false,
+            "restartCount": 0,
+            "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "imageID": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1",
+            "containerID": "cri-o://00e86b2d46e9556905b9cc6701d79a8863d7f9e1f1695af2e977b08f45a62636",
+            "started": false,
+            "volumeMounts": [
+              {
+                "name": "node-pullsecrets",
+                "mountPath": "/var/lib/kubelet/config.json"
+              },
+              {
+                "name": "buildworkdir",
+                "mountPath": "/tmp/build"
+              },
+              {
+                "name": "buildcachedir",
+                "mountPath": "/var/lib/containers/cache"
+              },
+              {
+                "name": "builder-dockercfg-24s67-push",
+                "mountPath": "/var/run/secrets/openshift.io/push",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "registry-pull-credentials-pull",
+                "mountPath": "/var/run/secrets/openshift.io/pull",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "builder-dockercfg-24s67-source-image0",
+                "mountPath": "/var/run/secrets/openshift.io/source-image/0",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "build-system-configs",
+                "mountPath": "/var/run/configs/openshift.io/build-system",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "name": "build-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/certs"
+              },
+              {
+                "name": "build-proxy-ca-bundles",
+                "mountPath": "/var/run/configs/openshift.io/pki"
+              },
+              {
+                "name": "container-storage-root",
+                "mountPath": "/var/lib/containers"
+              },
+              {
+                "name": "container-storage-run",
+                "mountPath": "/var/run/containers"
+              },
+              {
+                "name": "build-blob-cache",
+                "mountPath": "/var/cache/blobs"
+              },
+              {
+                "name": "kube-api-access-nf7ph",
+                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              }
+            ]
+          }
+        ],
+        "qosClass": "Burstable"
+      }
+    }
+  ]
+}

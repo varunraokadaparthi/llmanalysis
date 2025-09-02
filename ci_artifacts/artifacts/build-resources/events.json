@@ -1,0 +1,2345 @@
+{
+  "metadata": {
+    "resourceVersion": "4322304557"
+  },
+  "items": [
+    {
+      "metadata": {
+        "name": ".184579d4e7179bc8",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "78c0cf9e-5b3f-4ca8-970b-2b8bfa5d5686",
+        "resourceVersion": "4322264192",
+        "creationTimestamp": "2025-06-03T08:06:25Z",
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:25Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "namespace": "ci-op-5d4njmst"
+      },
+      "reason": "CiJobStarted",
+      "message": "Running job pull-ci-openshift-osde2e-main-hypershift-pr-check for PR https://github.com/openshift/osde2e/pull/2957 in namespace ci-op-5d4njmst from author jbpratt",
+      "source": {
+        "component": "ci-op-5d4njmst"
+      },
+      "firstTimestamp": "2025-06-03T08:06:25Z",
+      "lastTimestamp": "2025-06-03T08:06:25Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "ci-op-5d4njmst",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": ".184579d5261d76a6",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "f3b4bd39-0718-4f2d-85a4-1e317fa57a6f",
+        "resourceVersion": "4322264241",
+        "creationTimestamp": "2025-06-03T08:06:26Z",
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:26Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "namespace": "ci-op-5d4njmst"
+      },
+      "reason": "CiJobStarted",
+      "message": "Running job pull-ci-openshift-osde2e-main-code-quality-checks for PR https://github.com/openshift/osde2e/pull/2957 in namespace ci-op-5d4njmst from author jbpratt",
+      "source": {
+        "component": "ci-op-5d4njmst"
+      },
+      "firstTimestamp": "2025-06-03T08:06:26Z",
+      "lastTimestamp": "2025-06-03T08:06:26Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "ci-op-5d4njmst",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": ".18457a981b4f18e1",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "8b7939dc-c380-454c-adfa-407604576122",
+        "resourceVersion": "4322304557",
+        "creationTimestamp": "2025-06-03T08:20:24Z",
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:20:24Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "namespace": "ci-op-5d4njmst"
+      },
+      "reason": "CiJobFailed",
+      "message": "Running job pull-ci-openshift-osde2e-main-hypershift-pr-check for PR https://github.com/openshift/osde2e/pull/2957 in namespace ci-op-5d4njmst from author jbpratt",
+      "source": {
+        "component": "ci-op-5d4njmst"
+      },
+      "firstTimestamp": "2025-06-03T08:20:24Z",
+      "lastTimestamp": "2025-06-03T08:20:24Z",
+      "count": 1,
+      "type": "Warning",
+      "eventTime": null,
+      "reportingComponent": "ci-op-5d4njmst",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "ci-operator-created-by-ci.184579d4e6ff1a7e",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "3b1ec72b-c97b-46a9-bac0-ed77fc869462",
+        "resourceVersion": "4322264194",
+        "creationTimestamp": "2025-06-03T08:06:25Z",
+        "managedFields": [
+          {
+            "manager": "kube-controller-manager",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:25Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "PodDisruptionBudget",
+        "namespace": "ci-op-5d4njmst",
+        "name": "ci-operator-created-by-ci",
+        "uid": "5bd418e3-656c-46f6-9b03-f5321489557a",
+        "apiVersion": "policy/v1",
+        "resourceVersion": "4322264189"
+      },
+      "reason": "NoPods",
+      "message": "No matching pods found",
+      "source": {
+        "component": "controllermanager"
+      },
+      "firstTimestamp": "2025-06-03T08:06:25Z",
+      "lastTimestamp": "2025-06-03T08:06:25Z",
+      "count": 2,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "controllermanager",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "ci-operator-created-by-ci.184579d56b15e7bd",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "b9032f63-da16-4385-ac14-72c4cba95879",
+        "resourceVersion": "4322298190",
+        "creationTimestamp": "2025-06-03T08:06:27Z",
+        "managedFields": [
+          {
+            "manager": "kube-controller-manager",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:21Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "PodDisruptionBudget",
+        "namespace": "ci-op-5d4njmst",
+        "name": "ci-operator-created-by-ci",
+        "uid": "5bd418e3-656c-46f6-9b03-f5321489557a",
+        "apiVersion": "policy/v1",
+        "resourceVersion": "4322264191"
+      },
+      "reason": "CalculateExpectedPodCountFailed",
+      "message": "Failed to calculate the number of expected pods: builds.build.openshift.io does not implement the scale subresource",
+      "source": {
+        "component": "controllermanager"
+      },
+      "firstTimestamp": "2025-06-03T08:06:27Z",
+      "lastTimestamp": "2025-06-03T08:18:21Z",
+      "count": 25,
+      "type": "Warning",
+      "eventTime": null,
+      "reportingComponent": "controllermanager",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a7ad4080e4f",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "2880e16a-47f0-405c-a59b-a1bdc82c9628",
+        "resourceVersion": "4322297990",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297989"
+      },
+      "reason": "FailedScheduling",
+      "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}, 6 Insufficient memory. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling.",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Warning",
+      "eventTime": "2025-06-03T08:18:18.265198Z",
+      "action": "Scheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a7b3024a3af",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "8ee7d32d-8bb5-4379-a6db-443712408d36",
+        "resourceVersion": "4322298464",
+        "creationTimestamp": "2025-06-03T08:18:19Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:18:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:series": {
+                ".": {},
+                "f:count": {},
+                "f:lastObservedTime": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297992"
+      },
+      "reason": "FailedScheduling",
+      "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}, 6 Insufficient memory. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling.",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Warning",
+      "eventTime": "2025-06-03T08:18:19.810573Z",
+      "series": {
+        "count": 2,
+        "lastObservedTime": "2025-06-03T08:18:27.117531Z"
+      },
+      "action": "Scheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a810fd26718",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "ba9f6c6f-ab9e-48be-8c38-b576db49fa9d",
+        "resourceVersion": "4322299104",
+        "creationTimestamp": "2025-06-03T08:18:45Z",
+        "managedFields": [
+          {
+            "manager": "cluster-autoscaler",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:45Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297992"
+      },
+      "reason": "TriggeredScaleUp",
+      "message": "pod triggered scale-up: [{MachineSet/openshift-machine-api/build05-kwk66-ci-tests-worker-us-east-1a 21-\u003e22 (max: 120)}]",
+      "source": {
+        "component": "cluster-autoscaler"
+      },
+      "firstTimestamp": "2025-06-03T08:18:45Z",
+      "lastTimestamp": "2025-06-03T08:18:45Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "cluster-autoscaler",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a821b59cb46",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "a3be03f6-98dc-405a-a55a-55355da6e23c",
+        "resourceVersion": "4322299792",
+        "creationTimestamp": "2025-06-03T08:18:49Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:18:59Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:series": {
+                ".": {},
+                "f:count": {},
+                "f:lastObservedTime": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322298914"
+      },
+      "reason": "FailedScheduling",
+      "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 5 Insufficient memory, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling.",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Warning",
+      "eventTime": "2025-06-03T08:18:49.526507Z",
+      "series": {
+        "count": 2,
+        "lastObservedTime": "2025-06-03T08:18:59.533543Z"
+      },
+      "action": "Scheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a86c442cb68",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "888e3482-527e-4b79-affd-c26e63df6181",
+        "resourceVersion": "4322301810",
+        "creationTimestamp": "2025-06-03T08:19:09Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:19:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:series": {
+                ".": {},
+                "f:count": {},
+                "f:lastObservedTime": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322299793"
+      },
+      "reason": "FailedScheduling",
+      "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 4 Insufficient memory, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling.",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Warning",
+      "eventTime": "2025-06-03T08:19:09.540219Z",
+      "series": {
+        "count": 2,
+        "lastObservedTime": "2025-06-03T08:19:19.545348Z"
+      },
+      "action": "Scheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "code-quality-checks.18457a926a5a82f6",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "c7a7ea51-97c6-4949-a5e9-3550ebce0482",
+        "resourceVersion": "4322304044",
+        "creationTimestamp": "2025-06-03T08:19:59Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:20:09Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:series": {
+                ".": {},
+                "f:count": {},
+                "f:lastObservedTime": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "code-quality-checks",
+        "uid": "b7285553-7c3e-482b-b213-0421c6ed247d",
+        "apiVersion": "v1",
+        "resourceVersion": "4322303068"
+      },
+      "reason": "FailedScheduling",
+      "message": "0/42 nodes are available: 2 node(s) had untolerated taint {node-role.kubernetes.io/ci-longtests-worker: ci-longtests-worker}, 2 node(s) had untolerated taint {node-role.kubernetes.io/infra: }, 20 Insufficient cpu, 3 Insufficient memory, 3 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 5 node(s) didn't match Pod's node affinity/selector, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-builds-worker: ci-builds-worker}, 5 node(s) had untolerated taint {node-role.kubernetes.io/ci-prowjobs-worker: ci-prowjobs-worker}. preemption: 0/42 nodes are available: 20 No preemption victims found for incoming pod, 22 Preemption is not helpful for scheduling.",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Warning",
+      "eventTime": "2025-06-03T08:19:59.571431Z",
+      "series": {
+        "count": 2,
+        "lastObservedTime": "2025-06-03T08:20:09.578294Z"
+      },
+      "action": "Scheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7aca3fd8b0",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "66197e19-297b-49fd-aa52-939b49f22905",
+        "resourceVersion": "4322297976",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297973"
+      },
+      "reason": "Scheduled",
+      "message": "Successfully assigned ci-op-5d4njmst/hypershift-pr-check to ip-10-29-193-9.ec2.internal",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Normal",
+      "eventTime": "2025-06-03T08:18:18.101080Z",
+      "action": "Binding",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7aeff55e42",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "fe6906f0-21e4-419d-8660-879f14b25dd8",
+        "resourceVersion": "4322298026",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "managedFields": [
+          {
+            "manager": "multus-daemon",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297981"
+      },
+      "reason": "AddedInterface",
+      "message": "Add eth0 [10.130.55.42/23] from ovn-kubernetes",
+      "source": {
+        "component": "multus"
+      },
+      "firstTimestamp": "2025-06-03T08:18:18Z",
+      "lastTimestamp": "2025-06-03T08:18:18Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "multus",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7af181e630",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "f1e93213-8297-4334-a317-b80541f73b89",
+        "resourceVersion": "4322298032",
+        "creationTimestamp": "2025-06-03T08:18:18Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Pulling",
+      "message": "Pulling image \"registry.access.redhat.com/ubi8\"",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:18Z",
+      "lastTimestamp": "2025-06-03T08:18:18Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7b0ad8770c",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "a2bb7118-f24a-4ab7-b9dd-46b47458c538",
+        "resourceVersion": "4322298070",
+        "creationTimestamp": "2025-06-03T08:18:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Pulled",
+      "message": "Successfully pulled image \"registry.access.redhat.com/ubi8\" in 425ms (425ms including waiting). Image size: 212696314 bytes.",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:19Z",
+      "lastTimestamp": "2025-06-03T08:18:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7b12858b11",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "26ec04ad-0dca-4b24-9a22-8702df3a095b",
+        "resourceVersion": "4322298078",
+        "creationTimestamp": "2025-06-03T08:18:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Created",
+      "message": "Created container: ci-scheduling-dns-wait",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:19Z",
+      "lastTimestamp": "2025-06-03T08:18:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7b13b0a4fc",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "2c3ad060-708e-409e-9097-e1c3440f3d21",
+        "resourceVersion": "4322298082",
+        "creationTimestamp": "2025-06-03T08:18:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Started",
+      "message": "Started container ci-scheduling-dns-wait",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:19Z",
+      "lastTimestamp": "2025-06-03T08:18:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7c25593e7c",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "2c6137df-4c62-4323-8e05-8950b2aaa360",
+        "resourceVersion": "4322298332",
+        "creationTimestamp": "2025-06-03T08:18:23Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:23Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{place-entrypoint}"
+      },
+      "reason": "Pulled",
+      "message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\" already present on machine",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:23Z",
+      "lastTimestamp": "2025-06-03T08:18:23Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7ce717c35d",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "1d2b7586-743f-4175-86ce-a48d154e775a",
+        "resourceVersion": "4322298466",
+        "creationTimestamp": "2025-06-03T08:18:27Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{place-entrypoint}"
+      },
+      "reason": "Created",
+      "message": "Created container: place-entrypoint",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:27Z",
+      "lastTimestamp": "2025-06-03T08:18:27Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7ce7f66481",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "cc395cd0-c6a3-4d3c-aaea-ac58c9709bd6",
+        "resourceVersion": "4322298467",
+        "creationTimestamp": "2025-06-03T08:18:27Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.initContainers{place-entrypoint}"
+      },
+      "reason": "Started",
+      "message": "Started container place-entrypoint",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:27Z",
+      "lastTimestamp": "2025-06-03T08:18:27Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a7cef5c9897",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "44a97647-ba29-4978-abbf-bfdf10309565",
+        "resourceVersion": "4322298471",
+        "creationTimestamp": "2025-06-03T08:18:27Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{test}"
+      },
+      "reason": "Pulling",
+      "message": "Pulling image \"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c\"",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:27Z",
+      "lastTimestamp": "2025-06-03T08:18:27Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a8041bb4e1c",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "09d90fc6-cebe-4f7b-a03d-123411302e17",
+        "resourceVersion": "4322298967",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{test}"
+      },
+      "reason": "Pulled",
+      "message": "Successfully pulled image \"image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c\" in 14.266s (14.266s including waiting). Image size: 3800110821 bytes.",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a804b179bb4",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "b0c77e3d-3e68-464a-9cdd-22b90e7a8e8f",
+        "resourceVersion": "4322298973",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{test}"
+      },
+      "reason": "Created",
+      "message": "Created container: test",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a804c08840c",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "3a3499be-766d-4047-bdc0-27a55cb40a46",
+        "resourceVersion": "4322298974",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{test}"
+      },
+      "reason": "Started",
+      "message": "Started container test",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a804c186c0e",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "5b7f505b-8527-4576-b613-6ff303a38a9c",
+        "resourceVersion": "4322298975",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{sidecar}"
+      },
+      "reason": "Pulled",
+      "message": "Container image \"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\" already present on machine",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a8054e02384",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "cc0c5433-7c74-4604-82f5-74fad92b7f11",
+        "resourceVersion": "4322298979",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{sidecar}"
+      },
+      "reason": "Created",
+      "message": "Created container: sidecar",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "hypershift-pr-check.18457a8055ea6caf",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "a0a1d8c3-89a1-4969-b2b6-6e0a44f0bc43",
+        "resourceVersion": "4322298980",
+        "creationTimestamp": "2025-06-03T08:18:41Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:41Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "hypershift-pr-check",
+        "uid": "97bfee53-517f-4f1b-b07b-e12d095fb52c",
+        "apiVersion": "v1",
+        "resourceVersion": "4322297974",
+        "fieldPath": "spec.containers{sidecar}"
+      },
+      "reason": "Started",
+      "message": "Started container sidecar",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-9.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:18:41Z",
+      "lastTimestamp": "2025-06-03T08:18:41Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-9.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579d56afef946",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "0a7ae1a5-7899-48cc-81ad-1f8a325821f5",
+        "resourceVersion": "4322264293",
+        "creationTimestamp": "2025-06-03T08:06:27Z",
+        "managedFields": [
+          {
+            "manager": "kube-scheduler",
+            "operation": "Update",
+            "apiVersion": "events.k8s.io/v1",
+            "time": "2025-06-03T08:06:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:action": {},
+              "f:eventTime": {},
+              "f:note": {},
+              "f:reason": {},
+              "f:regarding": {},
+              "f:reportingController": {},
+              "f:reportingInstance": {},
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264290"
+      },
+      "reason": "Scheduled",
+      "message": "Successfully assigned ci-op-5d4njmst/src-amd64-build to ip-10-29-193-247.ec2.internal",
+      "source": {},
+      "firstTimestamp": null,
+      "lastTimestamp": null,
+      "type": "Normal",
+      "eventTime": "2025-06-03T08:06:27.833391Z",
+      "action": "Binding",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-ip-10-29-193-219"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dcb778f20a",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "50009cb9-fc2c-4ab0-9744-1b8f210503ce",
+        "resourceVersion": "4322265638",
+        "creationTimestamp": "2025-06-03T08:06:59Z",
+        "managedFields": [
+          {
+            "manager": "multus-daemon",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:59Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264305"
+      },
+      "reason": "AddedInterface",
+      "message": "Add eth0 [10.129.104.44/23] from ovn-kubernetes",
+      "source": {
+        "component": "multus"
+      },
+      "firstTimestamp": "2025-06-03T08:06:59Z",
+      "lastTimestamp": "2025-06-03T08:06:59Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "multus",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dcb9495dc8",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "a1fc66c3-731c-4a6b-9ebf-ea1c5c2c5d6e",
+        "resourceVersion": "4322265642",
+        "creationTimestamp": "2025-06-03T08:06:59Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:06:59Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Pulling",
+      "message": "Pulling image \"registry.access.redhat.com/ubi8\"",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:06:59Z",
+      "lastTimestamp": "2025-06-03T08:06:59Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dd003ab3de",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "c0a023ae-68dd-4477-a285-7712df5baeea",
+        "resourceVersion": "4322265705",
+        "creationTimestamp": "2025-06-03T08:07:00Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:00Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Pulled",
+      "message": "Successfully pulled image \"registry.access.redhat.com/ubi8\" in 1.19s (1.19s including waiting). Image size: 212696314 bytes.",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:00Z",
+      "lastTimestamp": "2025-06-03T08:07:00Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dd0db07460",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "5706da9f-f330-42a9-a431-0c771066f032",
+        "resourceVersion": "4322265711",
+        "creationTimestamp": "2025-06-03T08:07:00Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:00Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Created",
+      "message": "Created container: ci-scheduling-dns-wait",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:00Z",
+      "lastTimestamp": "2025-06-03T08:07:00Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dd148cdddf",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "db65ec75-14ad-4d48-9fef-4f594c6c6c8c",
+        "resourceVersion": "4322265712",
+        "creationTimestamp": "2025-06-03T08:07:00Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:00Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{ci-scheduling-dns-wait}"
+      },
+      "reason": "Started",
+      "message": "Started container ci-scheduling-dns-wait",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:00Z",
+      "lastTimestamp": "2025-06-03T08:07:00Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579dda25bbcf3",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "b6c509dc-059d-4e60-a203-ca4f3388349a",
+        "resourceVersion": "4322265846",
+        "creationTimestamp": "2025-06-03T08:07:03Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:03Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{extract-image-content}"
+      },
+      "reason": "Pulled",
+      "message": "Container image \"quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1\" already present on machine",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:03Z",
+      "lastTimestamp": "2025-06-03T08:07:03Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ddb9413a07",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "ee5f81d3-f795-495b-aa16-e2274f58ee54",
+        "resourceVersion": "4322265928",
+        "creationTimestamp": "2025-06-03T08:07:03Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:03Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{extract-image-content}"
+      },
+      "reason": "Created",
+      "message": "Created container: extract-image-content",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:03Z",
+      "lastTimestamp": "2025-06-03T08:07:03Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ddbbd189eb",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "3bebf719-17d2-4c01-98db-8d201f97362d",
+        "resourceVersion": "4322265935",
+        "creationTimestamp": "2025-06-03T08:07:03Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:07:03Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{extract-image-content}"
+      },
+      "reason": "Started",
+      "message": "Started container extract-image-content",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:07:03Z",
+      "lastTimestamp": "2025-06-03T08:07:03Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef29a95370",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "79accf85-685b-4d17-a1ad-da5f347fa71c",
+        "resourceVersion": "4322271587",
+        "creationTimestamp": "2025-06-03T08:08:18Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{manage-dockerfile}"
+      },
+      "reason": "Pulled",
+      "message": "Container image \"quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1\" already present on machine",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:18Z",
+      "lastTimestamp": "2025-06-03T08:08:18Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef38b31f46",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "6810be34-b46b-4dd7-aa1a-4443eadcdfa0",
+        "resourceVersion": "4322271610",
+        "creationTimestamp": "2025-06-03T08:08:18Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{manage-dockerfile}"
+      },
+      "reason": "Created",
+      "message": "Created container: manage-dockerfile",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:18Z",
+      "lastTimestamp": "2025-06-03T08:08:18Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef3bf905fd",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "ce5179ca-2108-4656-8c11-96a3240dcf73",
+        "resourceVersion": "4322271617",
+        "creationTimestamp": "2025-06-03T08:08:18Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:18Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.initContainers{manage-dockerfile}"
+      },
+      "reason": "Started",
+      "message": "Started container manage-dockerfile",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:18Z",
+      "lastTimestamp": "2025-06-03T08:08:18Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef659eb430",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "ca999623-d715-483a-b1c2-318a213a865c",
+        "resourceVersion": "4322271696",
+        "creationTimestamp": "2025-06-03T08:08:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.containers{docker-build}"
+      },
+      "reason": "Pulled",
+      "message": "Container image \"quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1476d76604bf67f235403464c3e8e05fb5fd0a292a897cccc610292821832fd1\" already present on machine",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:19Z",
+      "lastTimestamp": "2025-06-03T08:08:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef76f0b71c",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "807aef6b-2448-4afe-a9ac-1d973389fc4e",
+        "resourceVersion": "4322271729",
+        "creationTimestamp": "2025-06-03T08:08:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.containers{docker-build}"
+      },
+      "reason": "Created",
+      "message": "Created container: docker-build",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:19Z",
+      "lastTimestamp": "2025-06-03T08:08:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64-build.184579ef78a100e6",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "24eb3e17-fdbc-4cd3-9684-cabd141a1bc0",
+        "resourceVersion": "4322271732",
+        "creationTimestamp": "2025-06-03T08:08:19Z",
+        "managedFields": [
+          {
+            "manager": "kubelet",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:19Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:reportingInstance": {},
+              "f:source": {
+                "f:component": {},
+                "f:host": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Pod",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64-build",
+        "uid": "3e96a314-7256-46bb-851d-38de88e244a4",
+        "apiVersion": "v1",
+        "resourceVersion": "4322264291",
+        "fieldPath": "spec.containers{docker-build}"
+      },
+      "reason": "Started",
+      "message": "Started container docker-build",
+      "source": {
+        "component": "kubelet",
+        "host": "ip-10-29-193-247.ec2.internal"
+      },
+      "firstTimestamp": "2025-06-03T08:08:19Z",
+      "lastTimestamp": "2025-06-03T08:08:19Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "kubelet",
+      "reportingInstance": "ip-10-29-193-247.ec2.internal"
+    },
+    {
+      "metadata": {
+        "name": "src-amd64.184579efa3e1a02b",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "d6bcb7d7-b3dd-417a-8c92-a841bfe905c4",
+        "resourceVersion": "4322271799",
+        "creationTimestamp": "2025-06-03T08:08:20Z",
+        "managedFields": [
+          {
+            "manager": "openshift-controller-manager",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:08:20Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Build",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64",
+        "uid": "e86d6839-4604-4c67-a522-2aa89ee533d8",
+        "apiVersion": "build.openshift.io/v1",
+        "resourceVersion": "4322271797"
+      },
+      "reason": "BuildStarted",
+      "message": "Build ci-op-5d4njmst/src-amd64 is now running",
+      "source": {
+        "component": "build-controller"
+      },
+      "firstTimestamp": "2025-06-03T08:08:20Z",
+      "lastTimestamp": "2025-06-03T08:08:20Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "build-controller",
+      "reportingInstance": ""
+    },
+    {
+      "metadata": {
+        "name": "src-amd64.18457a7a851be13d",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "e8d440eb-9199-4825-8c9a-8063a7dae07d",
+        "resourceVersion": "4322297872",
+        "creationTimestamp": "2025-06-03T08:18:16Z",
+        "managedFields": [
+          {
+            "manager": "openshift-controller-manager",
+            "operation": "Update",
+            "apiVersion": "v1",
+            "time": "2025-06-03T08:18:16Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:count": {},
+              "f:firstTimestamp": {},
+              "f:involvedObject": {},
+              "f:lastTimestamp": {},
+              "f:message": {},
+              "f:reason": {},
+              "f:reportingComponent": {},
+              "f:source": {
+                "f:component": {}
+              },
+              "f:type": {}
+            }
+          }
+        ]
+      },
+      "involvedObject": {
+        "kind": "Build",
+        "namespace": "ci-op-5d4njmst",
+        "name": "src-amd64",
+        "uid": "e86d6839-4604-4c67-a522-2aa89ee533d8",
+        "apiVersion": "build.openshift.io/v1",
+        "resourceVersion": "4322297866"
+      },
+      "reason": "BuildCompleted",
+      "message": "Build ci-op-5d4njmst/src-amd64 completed successfully",
+      "source": {
+        "component": "build-controller"
+      },
+      "firstTimestamp": "2025-06-03T08:18:16Z",
+      "lastTimestamp": "2025-06-03T08:18:16Z",
+      "count": 1,
+      "type": "Normal",
+      "eventTime": null,
+      "reportingComponent": "build-controller",
+      "reportingInstance": ""
+    }
+  ]
+}

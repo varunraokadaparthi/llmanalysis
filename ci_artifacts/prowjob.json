@@ -1,0 +1,435 @@
+{
+	"kind": "ProwJob",
+	"apiVersion": "prow.k8s.io/v1",
+	"metadata": {
+		"name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+		"namespace": "ci",
+		"uid": "b9a3cfe6-3218-4f52-ab81-e61714bfa283",
+		"resourceVersion": "5695792259",
+		"generation": 8,
+		"creationTimestamp": "2025-06-03T08:06:08Z",
+		"labels": {
+			"ci.openshift.io/generator": "prowgen",
+			"created-by-prow": "true",
+			"event-GUID": "93040c10-4051-11f0-87b3-42a342fd0ca5",
+			"pj-rehearse.openshift.io/can-be-rehearsed": "true",
+			"prow.k8s.io/build-id": "1929811827588337664",
+			"prow.k8s.io/context": "hypershift-pr-check",
+			"prow.k8s.io/id": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+			"prow.k8s.io/is-optional": "true",
+			"prow.k8s.io/job": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+			"prow.k8s.io/refs.base_ref": "main",
+			"prow.k8s.io/refs.org": "openshift",
+			"prow.k8s.io/refs.pull": "2957",
+			"prow.k8s.io/refs.repo": "osde2e",
+			"prow.k8s.io/type": "presubmit"
+		},
+		"annotations": {
+			"prow.k8s.io/context": "ci/prow/hypershift-pr-check",
+			"prow.k8s.io/job": "pull-ci-openshift-osde2e-main-hypershift-pr-check"
+		},
+		"managedFields": [
+			{
+				"manager": "hook",
+				"operation": "Update",
+				"apiVersion": "prow.k8s.io/v1",
+				"time": "2025-06-03T08:06:08Z",
+				"fieldsType": "FieldsV1",
+				"fieldsV1": {
+					"f:metadata": {
+						"f:annotations": {
+							".": {},
+							"f:prow.k8s.io/context": {},
+							"f:prow.k8s.io/job": {}
+						},
+						"f:labels": {
+							".": {},
+							"f:ci.openshift.io/generator": {},
+							"f:created-by-prow": {},
+							"f:event-GUID": {},
+							"f:pj-rehearse.openshift.io/can-be-rehearsed": {},
+							"f:prow.k8s.io/context": {},
+							"f:prow.k8s.io/is-optional": {},
+							"f:prow.k8s.io/job": {},
+							"f:prow.k8s.io/refs.base_ref": {},
+							"f:prow.k8s.io/refs.org": {},
+							"f:prow.k8s.io/refs.pull": {},
+							"f:prow.k8s.io/refs.repo": {},
+							"f:prow.k8s.io/type": {}
+						}
+					},
+					"f:spec": {
+						".": {},
+						"f:agent": {},
+						"f:cluster": {},
+						"f:context": {},
+						"f:decoration_config": {
+							".": {},
+							"f:censor_secrets": {},
+							"f:gcs_configuration": {
+								".": {},
+								"f:bucket": {},
+								"f:compress_file_types": {},
+								"f:default_org": {},
+								"f:default_repo": {},
+								"f:mediaTypes": {
+									".": {},
+									"f:log": {}
+								},
+								"f:path_strategy": {}
+							},
+							"f:gcs_credentials_secret": {},
+							"f:grace_period": {},
+							"f:resources": {
+								".": {},
+								"f:clonerefs": {
+									".": {},
+									"f:limits": {
+										".": {},
+										"f:memory": {}
+									},
+									"f:requests": {
+										".": {},
+										"f:cpu": {},
+										"f:memory": {}
+									}
+								},
+								"f:initupload": {
+									".": {},
+									"f:limits": {
+										".": {},
+										"f:memory": {}
+									},
+									"f:requests": {
+										".": {},
+										"f:cpu": {},
+										"f:memory": {}
+									}
+								},
+								"f:place_entrypoint": {
+									".": {},
+									"f:limits": {
+										".": {},
+										"f:memory": {}
+									},
+									"f:requests": {
+										".": {},
+										"f:cpu": {},
+										"f:memory": {}
+									}
+								},
+								"f:sidecar": {
+									".": {},
+									"f:limits": {
+										".": {},
+										"f:memory": {}
+									},
+									"f:requests": {
+										".": {},
+										"f:cpu": {},
+										"f:memory": {}
+									}
+								}
+							},
+							"f:timeout": {},
+							"f:utility_images": {
+								".": {},
+								"f:clonerefs": {},
+								"f:entrypoint": {},
+								"f:initupload": {},
+								"f:sidecar": {}
+							}
+						},
+						"f:job": {},
+						"f:namespace": {},
+						"f:pod_spec": {
+							".": {},
+							"f:containers": {},
+							"f:serviceAccountName": {},
+							"f:volumes": {}
+						},
+						"f:prowjob_defaults": {
+							".": {},
+							"f:tenant_id": {}
+						},
+						"f:refs": {
+							".": {},
+							"f:base_link": {},
+							"f:base_ref": {},
+							"f:base_sha": {},
+							"f:org": {},
+							"f:pulls": {},
+							"f:repo": {},
+							"f:repo_link": {}
+						},
+						"f:report": {},
+						"f:rerun_command": {},
+						"f:type": {}
+					},
+					"f:status": {
+						".": {},
+						"f:startTime": {}
+					}
+				}
+			},
+			{
+				"manager": "crier",
+				"operation": "Update",
+				"apiVersion": "prow.k8s.io/v1",
+				"time": "2025-06-03T08:06:12Z",
+				"fieldsType": "FieldsV1",
+				"fieldsV1": {
+					"f:status": {
+						"f:prev_report_states": {
+							".": {},
+							"f:gcsk8sreporter": {},
+							"f:gcsreporter": {},
+							"f:github-reporter": {}
+						}
+					}
+				}
+			},
+			{
+				"manager": "prow-controller-manager",
+				"operation": "Update",
+				"apiVersion": "prow.k8s.io/v1",
+				"time": "2025-06-03T08:20:26Z",
+				"fieldsType": "FieldsV1",
+				"fieldsV1": {
+					"f:metadata": {
+						"f:labels": {
+							"f:prow.k8s.io/build-id": {},
+							"f:prow.k8s.io/id": {}
+						}
+					},
+					"f:status": {
+						"f:build_id": {},
+						"f:completionTime": {},
+						"f:description": {},
+						"f:pendingTime": {},
+						"f:pod_name": {},
+						"f:state": {},
+						"f:url": {}
+					}
+				}
+			}
+		]
+	},
+	"spec": {
+		"type": "presubmit",
+		"agent": "kubernetes",
+		"cluster": "build05",
+		"namespace": "ci",
+		"job": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+		"refs": {
+			"org": "openshift",
+			"repo": "osde2e",
+			"repo_link": "https://github.com/openshift/osde2e",
+			"base_ref": "main",
+			"base_sha": "37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788",
+			"base_link": "https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788",
+			"pulls": [
+				{
+					"number": 2957,
+					"author": "jbpratt",
+					"sha": "f4ba56e6dc644be9526d1905280be83b3be2a4a5",
+					"title": "SDCICD-1561: re-request konflux pipelines",
+					"head_ref": "SDCICD-1561",
+					"link": "https://github.com/openshift/osde2e/pull/2957",
+					"commit_link": "https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5",
+					"author_link": "https://github.com/jbpratt"
+				}
+			]
+		},
+		"report": true,
+		"context": "ci/prow/hypershift-pr-check",
+		"rerun_command": "/test hypershift-pr-check",
+		"pod_spec": {
+			"volumes": [
+				{
+					"name": "manifest-tool-local-pusher",
+					"secret": {
+						"secretName": "manifest-tool-local-pusher"
+					}
+				},
+				{
+					"name": "osde2e-common",
+					"secret": {
+						"secretName": "osde2e-common"
+					}
+				},
+				{
+					"name": "osde2e-credentials",
+					"secret": {
+						"secretName": "osde2e-credentials"
+					}
+				},
+				{
+					"name": "osde2e-hypershift-credentials",
+					"secret": {
+						"secretName": "osde2e-hypershift-credentials"
+					}
+				},
+				{
+					"name": "pull-secret",
+					"secret": {
+						"secretName": "registry-pull-credentials"
+					}
+				},
+				{
+					"name": "result-aggregator",
+					"secret": {
+						"secretName": "result-aggregator"
+					}
+				}
+			],
+			"containers": [
+				{
+					"name": "",
+					"image": "ci-operator:latest",
+					"command": [
+						"ci-operator"
+					],
+					"args": [
+						"--gcs-upload-secret=/secrets/gcs/service-account.json",
+						"--image-import-pull-secret=/etc/pull-secret/.dockerconfigjson",
+						"--report-credentials-file=/etc/report/credentials",
+						"--secret-dir=/secrets/osde2e-common",
+						"--secret-dir=/secrets/osde2e-credentials",
+						"--secret-dir=/secrets/osde2e-hypershift-credentials",
+						"--target=hypershift-pr-check"
+					],
+					"resources": {
+						"requests": {
+							"cpu": "10m"
+						}
+					},
+					"volumeMounts": [
+						{
+							"name": "gcs-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/gcs"
+						},
+						{
+							"name": "manifest-tool-local-pusher",
+							"readOnly": true,
+							"mountPath": "/secrets/manifest-tool"
+						},
+						{
+							"name": "osde2e-common",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-common"
+						},
+						{
+							"name": "osde2e-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-credentials"
+						},
+						{
+							"name": "osde2e-hypershift-credentials",
+							"readOnly": true,
+							"mountPath": "/secrets/osde2e-hypershift-credentials"
+						},
+						{
+							"name": "pull-secret",
+							"readOnly": true,
+							"mountPath": "/etc/pull-secret"
+						},
+						{
+							"name": "result-aggregator",
+							"readOnly": true,
+							"mountPath": "/etc/report"
+						}
+					],
+					"imagePullPolicy": "Always"
+				}
+			],
+			"serviceAccountName": "ci-operator"
+		},
+		"decoration_config": {
+			"timeout": "6h0m0s",
+			"grace_period": "1h0m0s",
+			"utility_images": {
+				"clonerefs": "us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca",
+				"initupload": "us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca",
+				"entrypoint": "us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca",
+				"sidecar": "us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca"
+			},
+			"resources": {
+				"clonerefs": {
+					"limits": {
+						"memory": "3Gi"
+					},
+					"requests": {
+						"cpu": "100m",
+						"memory": "500Mi"
+					}
+				},
+				"initupload": {
+					"limits": {
+						"memory": "200Mi"
+					},
+					"requests": {
+						"cpu": "100m",
+						"memory": "50Mi"
+					}
+				},
+				"place_entrypoint": {
+					"limits": {
+						"memory": "100Mi"
+					},
+					"requests": {
+						"cpu": "100m",
+						"memory": "25Mi"
+					}
+				},
+				"sidecar": {
+					"limits": {
+						"memory": "2Gi"
+					},
+					"requests": {
+						"cpu": "100m",
+						"memory": "250Mi"
+					}
+				}
+			},
+			"gcs_configuration": {
+				"bucket": "test-platform-results",
+				"path_strategy": "single",
+				"default_org": "openshift",
+				"default_repo": "origin",
+				"mediaTypes": {
+					"log": "text/plain"
+				},
+				"compress_file_types": [
+					"txt",
+					"log",
+					"json",
+					"tar",
+					"html",
+					"yaml"
+				]
+			},
+			"gcs_credentials_secret": "gce-sa-credentials-gcs-publisher",
+			"censor_secrets": true
+		},
+		"prowjob_defaults": {
+			"tenant_id": "GlobalDefaultID"
+		}
+	},
+	"status": {
+		"startTime": "2025-06-03T08:06:08Z",
+		"pendingTime": "2025-06-03T08:06:08Z",
+		"completionTime": "2025-06-03T08:20:26Z",
+		"state": "failure",
+		"description": "Job failed.",
+		"url": "https://prow.ci.openshift.org/view/gs/test-platform-results/pr-logs/pull/openshift_osde2e/2957/pull-ci-openshift-osde2e-main-hypershift-pr-check/1929811827588337664",
+		"pod_name": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+		"build_id": "1929811827588337664",
+		"prev_report_states": {
+			"gcsk8sreporter": "pending",
+			"gcsreporter": "pending",
+			"github-reporter": "pending"
+		}
+	}
+}

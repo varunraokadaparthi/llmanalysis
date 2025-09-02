@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "resourceVersion": "4322304557"
+  },
+  "items": [
+    {
+      "metadata": {
+        "name": "src-amd64",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "e86d6839-4604-4c67-a522-2aa89ee533d8",
+        "resourceVersion": "4322297866",
+        "generation": 2,
+        "creationTimestamp": "2025-06-03T08:06:27Z",
+        "labels": {
+          "OPENSHIFT_CI": "true",
+          "ci.openshift.io/jobid": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+          "ci.openshift.io/jobname": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+          "ci.openshift.io/jobtype": "presubmit",
+          "ci.openshift.io/metadata.branch": "main",
+          "ci.openshift.io/metadata.org": "openshift",
+          "ci.openshift.io/metadata.repo": "osde2e",
+          "ci.openshift.io/metadata.target": "hypershift-pr-check",
+          "ci.openshift.io/metadata.variant": "",
+          "created-by-ci": "true",
+          "creates": "src"
+        },
+        "annotations": {
+          "ci.openshift.io/job-spec": "{\"type\":\"presubmit\",\"job\":\"pull-ci-openshift-osde2e-main-hypershift-pr-check\",\"buildid\":\"1929811827588337664\",\"prowjobid\":\"e529cf14-230a-4224-9b0f-1b6998f35cae\",\"refs\":{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"title\":\"SDCICD-1561: re-request konflux pipelines\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]},\"decoration_config\":{\"timeout\":\"6h0m0s\",\"grace_period\":\"1h0m0s\",\"utility_images\":{\"clonerefs\":\"us-docker.pkg.dev/k8s-infra-prow/images/clonerefs:v20250522-9b3f5faca\",\"initupload\":\"us-docker.pkg.dev/k8s-infra-prow/images/initupload:v20250522-9b3f5faca\",\"entrypoint\":\"us-docker.pkg.dev/k8s-infra-prow/images/entrypoint:v20250522-9b3f5faca\",\"sidecar\":\"us-docker.pkg.dev/k8s-infra-prow/images/sidecar:v20250522-9b3f5faca\"},\"resources\":{\"clonerefs\":{\"limits\":{\"memory\":\"3Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"500Mi\"}},\"initupload\":{\"limits\":{\"memory\":\"200Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"50Mi\"}},\"place_entrypoint\":{\"limits\":{\"memory\":\"100Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"25Mi\"}},\"sidecar\":{\"limits\":{\"memory\":\"2Gi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"250Mi\"}}},\"gcs_configuration\":{\"bucket\":\"test-platform-results\",\"path_strategy\":\"single\",\"default_org\":\"openshift\",\"default_repo\":\"origin\",\"mediaTypes\":{\"log\":\"text/plain\"},\"compress_file_types\":[\"txt\",\"log\",\"json\",\"tar\",\"html\",\"yaml\"]},\"gcs_credentials_secret\":\"gce-sa-credentials-gcs-publisher\",\"censor_secrets\":true}}",
+          "openshift.io/build.pod-name": "src-amd64-build"
+        },
+        "ownerReferences": [
+          {
+            "apiVersion": "image.openshift.io/v1",
+            "kind": "ImageStream",
+            "name": "pipeline",
+            "uid": "158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa"
+          }
+        ],
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "build.openshift.io/v1",
+            "time": "2025-06-03T08:06:27Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  ".": {},
+                  "f:ci.openshift.io/job-spec": {}
+                },
+                "f:labels": {
+                  ".": {},
+                  "f:OPENSHIFT_CI": {},
+                  "f:ci.openshift.io/jobid": {},
+                  "f:ci.openshift.io/jobname": {},
+                  "f:ci.openshift.io/jobtype": {},
+                  "f:ci.openshift.io/metadata.branch": {},
+                  "f:ci.openshift.io/metadata.org": {},
+                  "f:ci.openshift.io/metadata.repo": {},
+                  "f:ci.openshift.io/metadata.target": {},
+                  "f:ci.openshift.io/metadata.variant": {},
+                  "f:created-by-ci": {},
+                  "f:creates": {}
+                },
+                "f:ownerReferences": {
+                  ".": {},
+                  "k:{\"uid\":\"158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa\"}": {}
+                }
+              },
+              "f:spec": {
+                "f:nodeSelector": {
+                  "f:kubernetes.io/arch": {}
+                },
+                "f:output": {
+                  "f:imageLabels": {},
+                  "f:to": {}
+                },
+                "f:resources": {
+                  "f:requests": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  }
+                },
+                "f:source": {
+                  "f:dockerfile": {},
+                  "f:images": {},
+                  "f:type": {}
+                },
+                "f:strategy": {
+                  "f:dockerStrategy": {
+                    ".": {},
+                    "f:env": {},
+                    "f:forcePull": {},
+                    "f:from": {},
+                    "f:imageOptimizationPolicy": {},
+                    "f:noCache": {},
+                    "f:pullSecret": {}
+                  },
+                  "f:type": {}
+                }
+              }
+            }
+          },
+          {
+            "manager": "openshift-controller-manager",
+            "operation": "Update",
+            "apiVersion": "build.openshift.io/v1",
+            "time": "2025-06-03T08:18:16Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:annotations": {
+                  "f:openshift.io/build.pod-name": {}
+                }
+              },
+              "f:spec": {
+                "f:output": {
+                  "f:pushSecret": {}
+                }
+              },
+              "f:status": {
+                "f:completionTimestamp": {},
+                "f:duration": {},
+                "f:outputDockerImageReference": {},
+                "f:phase": {},
+                "f:startTimestamp": {}
+              }
+            }
+          }
+        ]
+      },
+      "spec": {
+        "source": {
+          "type": "Dockerfile",
+          "dockerfile": "\nFROM pipeline:root\nADD ./clonerefs /clonerefs\nRUN umask 0002 \u0026\u0026 /clonerefs \u0026\u0026 find /go/src -type d -not -perm -0775 | xargs --max-procs 10 --max-args 100 --no-run-if-empty chmod g+xw\nWORKDIR /go/src/github.com/openshift/osde2e/\nENV GOPATH=/go\n",
+          "images": [
+            {
+              "from": {
+                "kind": "DockerImage",
+                "name": "registry.build05.ci.openshift.org/ci/managed-clonerefs@sha256:2332c6f8730346155bcd2903a79e3af25c853b36f82b8157e0988f67baee7801"
+              },
+              "paths": [
+                {
+                  "sourcePath": "/clonerefs",
+                  "destinationDir": "."
+                }
+              ]
+            }
+          ]
+        },
+        "strategy": {
+          "type": "Docker",
+          "dockerStrategy": {
+            "from": {
+              "kind": "ImageStreamTag",
+              "namespace": "ci-op-5d4njmst",
+              "name": "pipeline:root"
+            },
+            "pullSecret": {
+              "name": "registry-pull-credentials"
+            },
+            "noCache": true,
+            "env": [
+              {
+                "name": "BUILD_LOGLEVEL",
+                "value": "0"
+              },
+              {
+                "name": "CLONEREFS_OPTIONS",
+                "value": "{\"src_root\":\"/go\",\"log\":\"/dev/null\",\"git_user_name\":\"ci-robot\",\"git_user_email\":\"ci-robot@openshift.io\",\"refs\":[{\"org\":\"openshift\",\"repo\":\"osde2e\",\"repo_link\":\"https://github.com/openshift/osde2e\",\"base_ref\":\"main\",\"base_sha\":\"37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"base_link\":\"https://github.com/openshift/osde2e/commit/37f0f04ba8d7f5ed0d11fd8f61a3ab75e5b6a788\",\"pulls\":[{\"number\":2957,\"author\":\"jbpratt\",\"sha\":\"f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"head_ref\":\"SDCICD-1561\",\"link\":\"https://github.com/openshift/osde2e/pull/2957\",\"commit_link\":\"https://github.com/openshift/osde2e/pull/2957/commits/f4ba56e6dc644be9526d1905280be83b3be2a4a5\",\"author_link\":\"https://github.com/jbpratt\"}]}],\"fail\":true}"
+              }
+            ],
+            "forcePull": true,
+            "imageOptimizationPolicy": "SkipLayers"
+          }
+        },
+        "output": {
+          "to": {
+            "kind": "ImageStreamTag",
+            "namespace": "ci-op-5d4njmst",
+            "name": "pipeline:src-amd64"
+          },
+          "pushSecret": {
+            "name": "builder-dockercfg-24s67"
+          },
+          "imageLabels": [
+            {
+              "name": "io.openshift.build.commit.author"
+            },
+            {
+              "name": "io.openshift.build.commit.date"
+            },
+            {
+              "name": "io.openshift.build.commit.id"
+            },
+            {
+              "name": "io.openshift.build.commit.message"
+            },
+            {
+              "name": "io.openshift.build.commit.ref"
+            },
+            {
+              "name": "io.openshift.build.name"
+            },
+            {
+              "name": "io.openshift.build.namespace"
+            },
+            {
+              "name": "io.openshift.build.source-context-dir"
+            },
+            {
+              "name": "io.openshift.build.source-location"
+            },
+            {
+              "name": "io.openshift.ci.from.root",
+              "value": "sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38"
+            },
+            {
+              "name": "vcs-ref"
+            },
+            {
+              "name": "vcs-type"
+            },
+            {
+              "name": "vcs-url"
+            }
+          ]
+        },
+        "resources": {
+          "requests": {
+            "cpu": "100m",
+            "memory": "200Mi"
+          }
+        },
+        "postCommit": {},
+        "nodeSelector": {
+          "kubernetes.io/arch": "amd64"
+        }
+      },
+      "status": {
+        "phase": "Complete",
+        "startTimestamp": "2025-06-03T08:06:27Z",
+        "completionTimestamp": "2025-06-03T08:18:16Z",
+        "duration": 709000000000,
+        "outputDockerImageReference": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline:src-amd64",
+        "output": {
+          "to": {
+            "imageDigest": "sha256:ca4e2ee9a8a51b88074c65d86df1481bd68bee7adcded7179791b164f1e5cb41"
+          }
+        },
+        "stages": [
+          {
+            "name": "PullImages",
+            "startTime": "2025-06-03T08:11:28Z",
+            "durationMilliseconds": 161038,
+            "steps": [
+              {
+                "name": "PullBaseImage",
+                "startTime": "2025-06-03T08:11:28Z",
+                "durationMilliseconds": 161038
+              }
+            ]
+          },
+          {
+            "name": "Build",
+            "startTime": "2025-06-03T08:14:09Z",
+            "durationMilliseconds": 105277,
+            "steps": [
+              {
+                "name": "DockerBuild",
+                "startTime": "2025-06-03T08:14:09Z",
+                "durationMilliseconds": 105277
+              }
+            ]
+          },
+          {
+            "name": "PushImage",
+            "startTime": "2025-06-03T08:15:54Z",
+            "durationMilliseconds": 132600,
+            "steps": [
+              {
+                "name": "PushDockerImage",
+                "startTime": "2025-06-03T08:15:54Z",
+                "durationMilliseconds": 132600
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "type": "New",
+            "status": "False",
+            "lastUpdateTime": "2025-06-03T08:06:27Z",
+            "lastTransitionTime": "2025-06-03T08:06:27Z"
+          },
+          {
+            "type": "Pending",
+            "status": "False",
+            "lastUpdateTime": "2025-06-03T08:08:20Z",
+            "lastTransitionTime": "2025-06-03T08:08:20Z"
+          },
+          {
+            "type": "Running",
+            "status": "False",
+            "lastUpdateTime": "2025-06-03T08:18:16Z",
+            "lastTransitionTime": "2025-06-03T08:18:16Z"
+          },
+          {
+            "type": "Complete",
+            "status": "True",
+            "lastUpdateTime": "2025-06-03T08:18:16Z",
+            "lastTransitionTime": "2025-06-03T08:18:16Z"
+          }
+        ]
+      }
+    }
+  ]
+}

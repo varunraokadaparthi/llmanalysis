@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "resourceVersion": "4322304557"
+  },
+  "items": [
+    {
+      "metadata": {
+        "name": "pipeline",
+        "namespace": "ci-op-5d4njmst",
+        "uid": "158f5724-1ba1-4ef4-8a03-ac3d8b4d01fa",
+        "resourceVersion": "4322297970",
+        "generation": 3,
+        "creationTimestamp": "2025-06-03T08:06:25Z",
+        "labels": {
+          "OPENSHIFT_CI": "true",
+          "ci.openshift.io/jobid": "e529cf14-230a-4224-9b0f-1b6998f35cae",
+          "ci.openshift.io/jobname": "pull-ci-openshift-osde2e-main-hypershift-pr-check",
+          "ci.openshift.io/jobtype": "presubmit",
+          "ci.openshift.io/metadata.branch": "main",
+          "ci.openshift.io/metadata.org": "openshift",
+          "ci.openshift.io/metadata.repo": "osde2e",
+          "ci.openshift.io/metadata.target": "hypershift-pr-check",
+          "ci.openshift.io/metadata.variant": "",
+          "created-by-ci": "true"
+        },
+        "annotations": {
+          "openshift.io/image.dockerRepositoryCheck": "2025-06-03T08:06:27Z"
+        },
+        "managedFields": [
+          {
+            "manager": "ci-operator",
+            "operation": "Update",
+            "apiVersion": "image.openshift.io/v1",
+            "time": "2025-06-03T08:06:25Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:metadata": {
+                "f:labels": {
+                  ".": {},
+                  "f:OPENSHIFT_CI": {},
+                  "f:ci.openshift.io/jobid": {},
+                  "f:ci.openshift.io/jobname": {},
+                  "f:ci.openshift.io/jobtype": {},
+                  "f:ci.openshift.io/metadata.branch": {},
+                  "f:ci.openshift.io/metadata.org": {},
+                  "f:ci.openshift.io/metadata.repo": {},
+                  "f:ci.openshift.io/metadata.target": {},
+                  "f:ci.openshift.io/metadata.variant": {},
+                  "f:created-by-ci": {}
+                }
+              },
+              "f:spec": {
+                "f:lookupPolicy": {
+                  "f:local": {}
+                }
+              }
+            }
+          }
+        ]
+      },
+      "spec": {
+        "lookupPolicy": {
+          "local": true
+        },
+        "tags": [
+          {
+            "name": "root",
+            "annotations": null,
+            "from": {
+              "kind": "DockerImage",
+              "name": "quay-proxy.ci.openshift.org/openshift/ci:openshift_release_rhel-9-release-golang-1.23-openshift-4.19"
+            },
+            "generation": 3,
+            "importPolicy": {
+              "importMode": "PreserveOriginal"
+            },
+            "referencePolicy": {
+              "type": "Local"
+            }
+          }
+        ]
+      },
+      "status": {
+        "dockerImageRepository": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline",
+        "publicDockerImageRepository": "registry.build05.ci.openshift.org/ci-op-5d4njmst/pipeline",
+        "tags": [
+          {
+            "tag": "root",
+            "items": [
+              {
+                "created": "2025-06-03T08:06:27Z",
+                "dockerImageReference": "quay-proxy.ci.openshift.org/openshift/ci@sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38",
+                "image": "sha256:812c089fa784b0faf8904d82f3e4986fd20a2adc7433b525a941bb86b3ddea38",
+                "generation": 3
+              }
+            ]
+          },
+          {
+            "tag": "src",
+            "items": [
+              {
+                "created": "2025-06-03T08:18:18Z",
+                "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c",
+                "image": "sha256:d26b36315d264c241632f97f8b8878bf244e532e916ea243b29a71a3504c2e7c",
+                "generation": 3
+              }
+            ]
+          },
+          {
+            "tag": "src-amd64",
+            "items": [
+              {
+                "created": "2025-06-03T08:18:07Z",
+                "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/ci-op-5d4njmst/pipeline@sha256:ca4e2ee9a8a51b88074c65d86df1481bd68bee7adcded7179791b164f1e5cb41",
+                "image": "sha256:ca4e2ee9a8a51b88074c65d86df1481bd68bee7adcded7179791b164f1e5cb41",
+                "generation": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
